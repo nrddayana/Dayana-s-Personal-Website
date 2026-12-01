@@ -1,0 +1,2396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website | Nur Anisa Dayana</title>
+
+<style>
+:root {
+  --lavender: #d9c4f5;
+  --lilac: #b99add;
+  --pink: #f2d9ef;
+  --ink: #17131e;
+  --muted: #746b80;
+  --line: rgba(83,59,111,.16);
+  --shadow: 0 18px 45px rgba(42,26,62,.12);
+  --radius: 22px;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 10% 15%, rgba(217,196,245,.35), transparent 28rem),
+    radial-gradient(circle at 90% 40%, rgba(242,217,239,.45), transparent 30rem),
+    #f7f3fb;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  line-height: 1.65;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a { color: inherit; }
+img { max-width: 100%; display: block; }
+
+.container {
+  width: min(1120px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+/* TOP BANNER */
+.hero {
+  width: 100%;
+  height: 390px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  color: white;
+  background:
+    linear-gradient(115deg, rgba(23,19,30,.62), rgba(65,43,92,.48)),
+    url("background home page.jpeg") center/cover no-repeat;
+  isolation: isolate;
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 50%;
+  width: 390px;
+  height: 390px;
+  z-index: -1;
+  animation: floatCircle 8s infinite alternate ease-in-out;
+}
+
+@keyframes floatCircle {
+  from { transform: translateY(0px) scale(1); }
+  to { transform: translateY(15px) scale(1.05); }
+}
+
+.hero::before { top: -250px; left: -90px; }
+.hero::after { bottom: -290px; right: -60px; width: 520px; height: 520px; }
+
+.hero-content { padding: 55px 15px; }
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: .32em;
+  font-size: .78rem;
+  font-weight: 700;
+  color: #f6e7ff;
+  text-shadow: 0 2px 10px rgba(0,0,0,.45);
+}
+
+h1 {
+  margin: 14px auto 12px;
+  max-width: 950px;
+  font-size: clamp(2.2rem, 6vw, 4.5rem);
+  line-height: 1.02;
+  letter-spacing: .025em;
+  text-transform: uppercase;
+  text-shadow: 0 6px 26px rgba(23,19,30,.65);
+}
+
+/* MARQUEE RIBBON BAR DI BAWAH BANNER */
+.marquee-bar {
+  background: linear-gradient(90deg, #eadcf9, #f7e3f5, #eadcf9);
+  color: #634484;
+  padding: 7px 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  border-top: 1px solid rgba(185,154,221,.35);
+  border-bottom: 1px solid rgba(185,154,221,.35);
+  letter-spacing: 0.08em;
+}
+
+.marquee-bar marquee {
+  display: block;
+}
+
+/* NAVIGATION */
+.nav-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(23,19,30,.96);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(20,13,29,.16);
+}
+
+.navbar {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.brand {
+  display: none;
+  color: white;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-links a {
+  display: block;
+  padding: 11px 16px;
+  border-radius: 999px;
+  color: #eee5f8;
+  text-decoration: none;
+  font-size: .92rem;
+  font-weight: 700;
+  transition: .25s ease;
+  cursor: pointer;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--ink);
+  background: var(--lavender);
+  transform: translateY(-1px);
+}
+
+.menu-toggle {
+  display: none;
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 12px;
+  background: transparent;
+  color: white;
+  padding: 9px 12px;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* GENERAL SECTION & PAGE SWITCHING */
+main {
+  padding: 44px 0 70px;
+  flex: 1;
+}
+
+.page-content {
+  display: none;
+}
+
+.page-content.active-page {
+  display: block;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.section-card {
+  padding: clamp(22px, 4vw, 42px);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255,255,255,.86);
+  box-shadow: var(--shadow);
+}
+
+.section-heading {
+  text-align: center;
+  margin: 0 0 28px;
+}
+
+.section-heading .kicker {
+  color: #8d70b1;
+  text-transform: uppercase;
+  letter-spacing: .24em;
+  font-size: .72rem;
+  font-weight: 800;
+}
+
+h2 {
+  margin: 5px 0 0;
+  color: var(--ink);
+  font-size: clamp(1.7rem, 4vw, 2.35rem);
+  line-height: 1.2;
+}
+
+.section-heading p {
+  color: var(--muted);
+  margin: 9px 0 0;
+}
+
+abbr {
+  text-decoration: underline dotted #8d70b1;
+  cursor: help;
+  font-weight: bold;
+}
+
+pre.aesthetic-quote {
+  background: #f3eafb;
+  border-left: 4px solid #b99add;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-family: "Courier New", Courier, monospace;
+  font-size: 0.88rem;
+  color: #463459;
+  overflow-x: auto;
+  margin: 16px 0;
+}
+
+/* HOME PAGE */
+.intro-grid {
+  display: grid;
+  grid-template-columns: minmax(230px, .82fr) 1.3fr;
+  align-items: center;
+  gap: clamp(25px, 5vw, 58px);
+}
+
+.portrait-frame {
+  padding: 10px;
+  border-radius: 28px;
+  background: linear-gradient(145deg, #d9c4f5, #f2d9ef, #30233e);
+  box-shadow: 0 18px 35px rgba(71,47,98,.2);
+  transform: rotate(-2deg);
+  transition: transform 0.3s ease;
+}
+
+.portrait-frame:hover {
+  transform: rotate(0deg) scale(1.02);
+}
+
+.portrait-frame img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #d9c4f5, #f2d9ef);
+}
+
+.intro-copy .hello {
+  color: #9274b7;
+  font-size: .82rem;
+  font-weight: 800;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+
+.intro-copy h3 {
+  margin: 8px 0 14px;
+  font-size: clamp(1.8rem, 4vw, 2.7rem);
+  line-height: 1.15;
+}
+
+.intro-copy p { color: #5e5668; }
+
+/* MUSIC INSIDE HOME PAGE */
+.home-music {
+  margin-top: 38px;
+  padding-top: 30px;
+  border-top: 1px solid var(--line);
+}
+
+.music-panel {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 22px;
+  align-items: center;
+  padding: 22px;
+  border-radius: 20px;
+  color: white;
+  background: linear-gradient(120deg, #211a2c, #58436f);
+}
+
+.album-art-img {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.music-panel h3 { margin: 0 0 3px; }
+
+.music-panel p {
+  margin: 0 0 13px;
+  color: #e5d9ef;
+  font-size: .9rem;
+}
+
+audio {
+  width: 100%;
+  max-width: 520px;
+  height: 42px;
+}
+
+.music-note {
+  color: #e5d9ef;
+  font-size: .78rem;
+  margin-top: 9px !important;
+}
+
+/* ANCHOR JUMP BAR */
+.anchor-nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.anchor-btn {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #efe5f8;
+  color: #5b4377;
+  font-size: 0.82rem;
+  font-weight: bold;
+  text-decoration: none;
+  border: 1px solid #d9c4f5;
+  transition: 0.2s;
+  display: inline-block;
+}
+
+.anchor-btn:hover {
+  background: #b99add;
+  color: white;
+}
+
+/* BIODATA SECTION */
+.biodata-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 13px;
+  margin-bottom: 30px;
+}
+
+.info-item {
+  padding: 16px 18px;
+  border-radius: 15px;
+  background: #f7f1fc;
+  border: 1px solid #eadff6;
+}
+
+.info-item span {
+  display: block;
+  margin-bottom: 4px;
+  color: #8c70aa;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.info-item strong { overflow-wrap: anywhere; }
+
+/* LISTS */
+.lists-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.list-box {
+  background: #f7f1fc;
+  padding: 20px 24px;
+  border-radius: 15px;
+  border: 1px solid #eadff6;
+}
+
+.list-box h3 {
+  margin-top: 0;
+  color: #463459;
+}
+
+ul.custom-marker-list {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+}
+
+ul.custom-marker-list li {
+  position: relative;
+  padding-left: 26px;
+  margin-bottom: 8px;
+}
+
+ul.custom-marker-list li::before {
+  content: "✦";
+  position: absolute;
+  left: 0;
+  color: #9274b7;
+  font-weight: bold;
+}
+
+ol.styled-order-list {
+  padding-left: 22px;
+  margin: 0;
+  color: #30233e;
+}
+
+ol.styled-order-list li {
+  margin-bottom: 8px;
+  padding-left: 4px;
+}
+
+ol.styled-order-list li::marker {
+  color: #8d70b1;
+  font-weight: 800;
+}
+
+/* EDUCATION TABLE */
+.table-scroll {
+  overflow-x: auto;
+  border-radius: 16px;
+  border: 1px solid #dfd0f0;
+}
+
+table.edu-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+}
+
+.edu-table th, .edu-table td {
+  padding: 15px 16px;
+  text-align: left;
+  border: 1px solid #e6daf2;
+  vertical-align: middle;
+}
+
+table.edu-table th:nth-child(2),
+table.edu-table td:nth-child(2) {
+  min-width: 165px;
+  white-space: nowrap;
+}
+
+.edu-table thead th {
+  color: white;
+  background: #30233e;
+  font-size: .88rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.edu-table tbody tr:nth-child(even) td { background: #faf6fe; }
+.edu-table tbody tr:hover td { background: #f1e6fb; }
+
+.edu-table tfoot td {
+  background: #ede1f9;
+  font-weight: bold;
+  text-align: center;
+  color: #463459;
+}
+
+.school-photo-cell {
+  text-align: center;
+}
+
+.school-img {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 8px;
+  display: block;
+  object-fit: contain;
+  border-radius: 10px;
+  border: 2px solid #d9c4f5;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease;
+}
+
+.school-img:hover {
+  transform: scale(1.08);
+}
+
+.photo-toggle-btn {
+  padding: 5px 11px;
+  font-size: 0.76rem;
+}
+
+.school-memory-preview {
+  display: none;
+  width: 180px;
+  max-width: 100%;
+  margin: 8px auto 0;
+  border-radius: 10px;
+  border: 2px solid #d9c4f5;
+  box-shadow: 0 6px 14px rgba(48, 35, 62, 0.12);
+}
+
+.map-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #8d70b1;
+  color: white;
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: bold;
+  transition: background 0.2s, transform 0.2s;
+  white-space: nowrap;
+}
+
+.map-btn:hover {
+  background: #30233e;
+  transform: translateY(-2px);
+}
+
+/* EXPERIENCE */
+.exp-badge-wrap {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.exp-badge {
+  display: inline-block;
+  padding: 9px 26px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #efe5fb, #f9e6f7);
+  border: 1px dashed #b99add;
+  color: #463459;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.exp-intro {
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+.exp-intro h3 {
+  margin: 0 0 6px;
+  font-size: 1.35rem;
+  color: var(--ink);
+}
+
+.exp-intro p {
+  margin: 0;
+  font-style: italic;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* ITEM PENGALAMAN & SUB-HEADER */
+.experience-item + .experience-item {
+  margin-top: 34px;
+  padding-top: 28px;
+  border-top: 1px dashed rgba(83,59,111,.2);
+}
+
+.exp-sub-header {
+  margin-bottom: 14px;
+}
+
+.exp-sub-header h3 {
+  margin: 0 0 4px;
+  color: #30233e;
+}
+
+.exp-meta {
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+/* GARIS PEMISAH ANTARA PENGALAMAN 1 & 2 */
+.section-divider {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--lilac), transparent);
+  margin: 48px 0;
+}
+
+/* GALERI GAMBAR MELINTANG (HORIZONTAL SCROLL) */
+.exp-gallery-strip {
+  display: flex;
+  gap: 16px;
+  padding: 18px;
+  border-radius: 18px;
+  background: #f7f1fc;
+  border: 1px solid #eadff6;
+  overflow-x: auto;
+  margin-bottom: 24px;
+}
+
+.exp-gallery-strip::-webkit-scrollbar {
+  height: 10px;
+}
+
+.exp-gallery-strip::-webkit-scrollbar-track {
+  background: #efe5fb;
+  border-radius: 999px;
+}
+
+.exp-gallery-strip::-webkit-scrollbar-thumb {
+  background: var(--lilac);
+  border-radius: 999px;
+}
+
+.exp-gallery-strip::-webkit-scrollbar-thumb:hover {
+  background: #8d70b1;
+}
+
+.exp-photo-card {
+  flex: 0 0 215px;
+  border-radius: 15px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 2px solid var(--lavender);
+  box-shadow: 0 8px 20px rgba(71, 47, 98, 0.08);
+  transition: transform 0.25s ease;
+}
+
+.exp-photo-card:hover {
+  transform: translateY(-4px);
+}
+
+.exp-photo-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+  background: linear-gradient(135deg, var(--lavender), var(--pink));
+}
+
+/* GALERI TERPISAH DALAM 1 BARIS (2 GAMBAR + 2 GAMBAR) */
+.exp-split-gallery {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+  padding: 18px;
+  border-radius: 18px;
+  background: #f7f1fc;
+  border: 1px solid #eadff6;
+  margin-bottom: 24px;
+}
+
+.exp-split-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.exp-group-label {
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #463459;
+  margin: 0 0 12px;
+  letter-spacing: 0.04em;
+}
+
+.exp-split-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.exp-split-row .exp-photo-card {
+  flex: unset;
+  width: 100%;
+  height: 100%;
+}
+
+.exp-split-row .exp-photo-card img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.exp-vertical-divider {
+  width: 2px;
+  background: linear-gradient(to bottom, transparent, var(--lilac), transparent);
+  border-radius: 999px;
+}
+
+/* KOTAK 2 KOLUM: WHAT I DO & WHAT I GET */
+.exp-columns {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.exp-box {
+  padding: 22px 26px;
+  border-radius: 18px;
+  background: #f7f1fc;
+  border: 1px solid #eadff6;
+  border-top: 4px solid var(--lilac);
+}
+
+.exp-box h3 {
+  margin: 0 0 14px;
+  text-align: center;
+  font-size: 1.12rem;
+  color: #30233e;
+}
+
+.exp-box ol {
+  margin: 0;
+  padding-left: 20px;
+  color: #463459;
+  font-size: 0.94rem;
+}
+
+.exp-box ol li {
+  margin-bottom: 7px;
+  padding-left: 4px;
+}
+
+.exp-box ol li::marker {
+  color: #8d70b1;
+  font-weight: 800;
+}
+
+/* RESPONSIVE */
+@media (max-width: 760px) {
+  .exp-columns {
+    grid-template-columns: 1fr;
+  }
+  .exp-photo-card {
+    flex: 0 0 185px;
+  }
+  .exp-photo-card img {
+    height: 230px;
+  }
+  .exp-split-gallery {
+    flex-direction: column;
+  }
+  .exp-vertical-divider {
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(to right, transparent, var(--lilac), transparent);
+    margin: 6px 0;
+  }
+  .exp-split-row .exp-photo-card {
+    flex: unset;
+  }
+  .exp-split-row .exp-photo-card img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 4 / 3;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    width: min(100% - 26px, 1120px);
+  }
+  main {
+    padding-top: 25px;
+  }
+}
+
+/* FAMILY LAYOUT (2 COLUMNS: PHOTOS LEFT, VERTICAL 9:16 VIDEO RIGHT) */
+.family-main-layout {
+  display: grid;
+  grid-template-columns: 1.85fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.family-photos-column {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.group-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 10px;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  scroll-margin-top: 90px;
+}
+
+.three-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.photo-card {
+  background: #f6effb;
+  border: 1px solid #e9def3;
+  border-radius: 16px;
+  padding: 10px;
+  margin: 0;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.photo-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(155, 111, 214, 0.14);
+}
+
+.photo-card.banner-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid #d9c4f5;
+  display: block;
+}
+
+.three-photo-grid .photo-card img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  height: auto;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 11px;
+  border: 2px solid #d9c4f5;
+  display: block;
+}
+
+.photo-caption {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.photo-caption strong {
+  display: block;
+  color: var(--ink);
+  font-size: 0.94rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.family-side-media {
+  background: #f7f1fc;
+  border: 1px dashed #b99add;
+  border-radius: 18px;
+  padding: 18px;
+  text-align: center;
+  position: sticky;
+  top: 86px;
+}
+
+.family-side-media h3 {
+  margin: 4px 0 6px;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.family-side-media p {
+  color: var(--muted);
+  font-size: 0.86rem;
+  margin: 0 0 12px;
+}
+
+.family-side-media video {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  height: auto;
+  border-radius: 14px;
+  border: 2px solid #d9c4f5;
+  background: #1b1224;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+.floating-hearts {
+  font-size: 1.5rem;
+  color: #8d70b1;
+  display: inline-block;
+  animation: floatAnim 2.5s ease-in-out infinite;
+}
+
+@keyframes floatAnim {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+/* CUSTOM HOVER POPUP UNTUK IMAGE MAP */
+.family-hover-popup {
+  position: fixed;
+  background: linear-gradient(135deg, #30233e, #58436f);
+  color: #ffffff;
+  padding: 8px 15px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  border: 1.5px solid #d9c4f5;
+  box-shadow: 0 8px 20px rgba(23, 19, 30, 0.28);
+  pointer-events: none;
+  z-index: 1000;
+  opacity: 0;
+  transform: translate(14px, 14px);
+  transition: opacity 0.15s ease;
+  white-space: nowrap;
+}
+
+.family-hover-popup.visible {
+  opacity: 1;
+}
+
+/* GALLERY */
+.gallery-filter-bar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+.filter-btn {
+  padding: 9px 18px;
+  border-radius: 999px;
+  border: 1.5px solid #cbb2eb;
+  background: #f7f1fc;
+  color: #463459;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.filter-btn:hover {
+  background: #eadcf9;
+  transform: translateY(-2px);
+}
+
+.filter-btn.active {
+  background: #30233e;
+  color: #ffffff;
+  border-color: #30233e;
+  box-shadow: 0 8px 18px rgba(48, 35, 62, 0.2);
+}
+
+.gallery-category-group {
+  margin-top: 34px;
+}
+
+.gallery-category-group.first-group {
+  margin-top: 8px;
+}
+
+.gallery-category-group.hide-group {
+  display: none;
+}
+
+.gallery-category-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1.5px dashed rgba(141, 112, 177, 0.35);
+}
+
+.gallery-category-header h3 {
+  margin: 0;
+  font-size: 1.22rem;
+  color: #30233e;
+}
+
+.gallery-category-count {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #f0e7fb;
+  color: #5b4377;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 17px;
+  background: #eee4f7;
+  border: 1px solid #e5d9ef;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: top;
+  transition: transform .35s ease;
+  background: linear-gradient(135deg, #d9c4f5, #f2d9ef);
+}
+
+.gallery-item.ratio-4-5 img {
+  aspect-ratio: 4 / 5;
+  max-height: 320px;
+}
+
+.gallery-item.ratio-6-19 img {
+  aspect-ratio: 6 / 19;
+  max-height: 460px;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.04);
+}
+
+.gallery-item figcaption {
+  padding: 12px 14px;
+  font-size: .85rem;
+  font-weight: 700;
+  line-height: 1.4;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+}
+
+/* BACK TO TOP ANCHOR BUTTON */
+.back-top-wrap {
+  text-align: center;
+  margin-top: 28px;
+}
+
+/* WIDGET JAM & TARIKH */
+.cute-clock-widget {
+  margin: 35px auto 10px;
+  width: fit-content;
+  max-width: 90%;
+  padding: 14px 28px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(235, 222, 250, 0.9), rgba(247, 230, 246, 0.9));
+  border: 2px solid rgba(185, 154, 221, 0.5);
+  box-shadow: 0 10px 25px rgba(71, 47, 98, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  font-weight: 700;
+  color: #463459;
+}
+
+.cute-clock-widget .date-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  color: #6b4c8d;
+}
+
+.cute-clock-widget .divider {
+  opacity: 0.3;
+  font-size: 0.8rem;
+}
+
+.cute-clock-widget .time-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1.05rem;
+  letter-spacing: 0.03em;
+  color: #30233e;
+}
+
+/* TOAST NOTIFICATION */
+.toast-notification {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #30233e;
+  color: #f6efff;
+  padding: 14px 22px;
+  border-radius: 16px;
+  border: 1px solid #b99add;
+  box-shadow: 0 12px 30px rgba(23,19,30,0.3);
+  font-size: 0.9rem;
+  font-weight: 700;
+  z-index: 999;
+  opacity: 0;
+  transform: translateY(20px);
+  pointer-events: none;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.toast-notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* FOOTER & SOCIAL ICON ROW */
+footer {
+  padding: 34px 15px 28px;
+  text-align: center;
+  color: #e9def4;
+  background: #17131e;
+  margin-top: auto;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 36px;
+  margin-bottom: 18px;
+}
+
+.footer-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(217, 196, 245, 0.12);
+  color: #d9c4f5;
+  transition: transform 0.25s ease, background 0.25s ease, color 0.25s ease;
+  text-decoration: none;
+}
+
+.footer-social-link:hover {
+  transform: translateY(-4px) scale(1.08);
+  background: var(--lavender);
+  color: var(--ink);
+}
+
+.footer-social-link svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+footer p {
+  margin: 4px 0;
+  font-size: .88rem;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 920px) {
+  .family-main-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .family-side-media {
+    position: static;
+  }
+
+  .family-side-media video {
+    max-width: 360px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .hero { height: 400px; }
+  .navbar { min-height: 65px; justify-content: space-between; }
+  .brand { display: inline-block; }
+  .menu-toggle { display: inline-block; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    right: 0;
+    padding: 13px 20px 18px;
+    flex-direction: column;
+    align-items: stretch;
+    background: rgba(23,19,30,.98);
+  }
+  .nav-links.open { display: flex; }
+  .nav-links a { text-align: center; }
+  .intro-grid, .lists-container, .exp-columns { grid-template-columns: 1fr; }
+  .portrait-frame { width: min(330px, 90%); margin: auto; }
+  .portrait-frame img { height: 350px; }
+  .exp-photo-card { flex: 0 0 185px; }
+  .exp-photo-card img { height: 230px; }
+
+  .cute-clock-widget {
+    flex-direction: column;
+    gap: 4px;
+    border-radius: 20px;
+    padding: 12px 20px;
+  }
+  .cute-clock-widget .divider { display: none; }
+}
+
+@media (max-width: 640px) {
+  .three-photo-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .container { width: min(100% - 26px, 1120px); }
+  main { padding-top: 25px; }
+  .biodata-grid, .gallery-grid { grid-template-columns: 1fr; }
+  .music-panel { grid-template-columns: 1fr; text-align: center; }
+  .album-art-img { margin: auto; }
+}
+</style>
+</head>
+
+<body id="top">
+
+<!-- TOP BANNER -->
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">A Little Space About Me</div>
+    <h1 id="pageTitle">Welcome to Dayana's Website!</h1>
+  </div>
+</header>
+
+<!-- MARQUEE BAWAH BANNER -->
+<div class="marquee-bar">
+  <marquee>⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹</marquee>
+</div>
+
+<!-- NAVIGATION MENU -->
+<div class="nav-wrap">
+  <nav class="navbar container" aria-label="Main navigation">
+    <a class="brand" onclick="navigateTo('home', 'Home Page')">MY SPACE ✦</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">
+      ☰ Menu
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" onclick="navigateTo('home', 'Home Page')" id="nav-home" class="active">Home Page</a></li>
+      <li><a href="#biodata" onclick="navigateTo('biodata', 'Biodata')" id="nav-biodata">Biodata</a></li>
+      <li><a href="#education" onclick="navigateTo('education', 'Education')" id="nav-education">Education</a></li>
+      <li><a href="#experience" onclick="navigateTo('experience', 'Experience')" id="nav-experience">Experience</a></li>
+      <li><a href="#family" onclick="navigateTo('family', 'Family')" id="nav-family">Family</a></li>
+      <li><a href="#gallery" onclick="navigateTo('gallery', 'Gallery')" id="nav-gallery">Gallery</a></li>
+    </ul>
+  </nav>
+</div>
+
+<main class="container">
+
+  <!-- PAGE 1: HOME PAGE -->
+  <div id="page-home" class="page-content active-page">
+    <section class="section-card">
+      <div class="section-heading">
+        <h2>Welcome to My Personal Website &gt;⩊&lt;</h2>
+        <p>Here's a short introduction to know about me!</p>
+      </div>
+
+      <div class="anchor-nav">
+        <a href="#intro-section" class="anchor-btn">↓ About Me</a>
+        <a href="#music-section" class="anchor-btn">↓ Favourite Music</a>
+      </div>
+
+      <div class="intro-grid" id="intro-section">
+        <div class="portrait-frame">
+          <img src="gambar diri.jpg" alt="My personal portrait" onerror="this.style.display='none'; this.parentElement.style.minHeight='350px';">
+        </div>
+
+        <div class="intro-copy">
+          <div class="hello">Hello There! I'm</div>
+          <h3> ݁ . ⊹ ₊ ݁. DAYANA ݁₊ ⊹ . ݁ </h3>
+          <p>
+            Hi everyone! My name is Dayana, and I'm currently a Diploma in Information Management student at UiTM Segamat, Johor.<br><br>
+            I would describe myself as an ambivert, quiet and easygoing person. During my free time, I enjoy watching Korean dramas, listening to music, and spending time with my favourite people.<br><br>
+            My goal is to continue my studies until I graduate with a degree and make my parents proud. One of my biggest motivation is my parents, and I hope one day I can repay all their sacrifices and provide them with a better life soon. That's a little bit about me. Nice to meet you all!💗
+          </p>
+
+          <pre class="aesthetic-quote">✦ Quote for my life: "Follow the flow" ✦</pre>
+        </div>
+      </div>
+
+      <div class="home-music" id="music-section">
+        <div class="section-heading">
+          <h2>My Favourite Music ♫</h2>
+          <p>Soundtrack for my day &gt;ᴗ&lt; </p>
+        </div>
+
+        <div class="music-panel">
+          <img src="gambar lagu rose.jpg" alt="ROSÉ Number One Girl Cover" class="album-art-img">
+
+          <div>
+            <h3>Number One Girl</h3>
+            <p>By ROSÉ</p>
+            <audio controls preload="metadata">
+              <source src="lagu number one girl.mp3" type="audio/mpeg">
+              Your browser does not support the audio element.
+            </audio>
+            <p class="music-note">
+              I just like this song because it makes me feel understood, especially when I<br>
+              just want to be someone's first choice without having ask for it.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="back-top-wrap">
+        <a href="#top" class="anchor-btn">↑ Back to Top</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 2: BIODATA -->
+  <div id="page-biodata" class="page-content">
+    <section class="section-card">
+      <div class="section-heading">
+        <div class="kicker">A Few Facts About Me</div>
+        <h2>My Biodata</h2>
+        <p>Some basic information about myself.</p>
+      </div>
+
+      <div class="biodata-grid">
+        <div class="info-item">
+          <span>Full Name</span>
+          <strong>Nur Anisa Dayana Binti Alvani</strong>
+        </div>
+        <div class="info-item">
+          <span>Nickname</span>
+          <strong>Dayana </strong>
+        </div>
+        <div class="info-item">
+          <span>Date of Birth</span>
+          <strong>4<sup>th</sup> May 2006</strong>
+        </div>
+        <div class="info-item">
+          <span>Place of Birth</span>
+          <strong>Hospital Sultanah Aminah, Johor</strong>
+        </div>
+        <div class="info-item">
+          <span>Hometown</span>
+          <strong>Jasin, Melaka<br>Kota Tinggi, Johor</strong>
+        </div>
+        <div class="info-item">
+          <span>Number of Siblings</span>
+          <strong>Total is 3 and I'm the middle one</strong>
+        </div>
+      </div>
+
+      <div class="lists-container">
+        <div class="list-box">
+          <h3>Things I Enjoy ♡</h3>
+          <ul class="custom-marker-list">
+            <li>Watching Korean dramas</li>
+            <li>Listening to musics</li>
+            <li>Doing my makeup and take pictures</li>
+            <li>Exploring cozy cafes with friends (and staying hydrated with H<sub>2</sub>O!)</li>
+          </ul>
+        </div>
+
+        <div class="list-box">
+          <h3>My Top Life Goals 🎯 </h3>
+          <ol class="styled-order-list">
+            <li>Graduate with <b>First Class Honours</b></li>
+            <li>Make my parents proud of my achievements</li>
+            <li>Travel to my dream destinations around the world</li>
+            <li>Make more money</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="back-top-wrap">
+        <a href="#top" class="anchor-btn">↑ Back to Top</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 3: EDUCATION -->
+  <div id="page-education" class="page-content">
+    <section class="section-card">
+      <div class="section-heading">
+        <div class="kicker">My Learning Journey</div>
+        <h2>Education Background</h2>
+        <p>Every institution has shaped who I am today.</p>
+      </div>
+
+      <div class="table-scroll">
+        <table class="edu-table">
+          <thead>
+            <tr>
+              <th rowspan="2">Level Education</th>
+              <th rowspan="2">Year / Period</th>
+              <th colspan="2" style="text-align: center;">Institution Details</th>
+              <th rowspan="2">Programme / Result</th>
+              <th rowspan="2">Location Map</th>
+            </tr>
+            <tr>
+              <th>School / Campus Photo</th>
+              <th>Institution Name</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- KINDERGARTEN -->
+            <tr>
+              <td><b>Kindergarten</b></td>
+              <td>2010 – 2012<br><small style="color: var(--muted);">(Age 4-6)</small></td>
+              <td class="school-photo-cell">
+                <img src="logo taski abim.jpeg" alt="Kindergarten" class="school-img" onerror="this.src='https://placehold.co/200x200/d9c4f5/30233e?text=Kindergarten'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="var img = document.getElementById('photoTaski'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('TASKI ABIM Photo 📸');">
+                  📸 View Photo
+                </a>
+                <img id="photoTaski" src="taski abim.jpeg" alt="TASKI ABIM Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/e5d5f7/30233e?text=TASKI+ABIM+Photo'">
+              </td>
+              <td>
+                <strong>TASKI ABIM Al Hidayah</strong><br>
+                <small style="color: var(--muted);">Miri, Sarawak</small>
+              </td>
+              <td>Preschool</td>
+              <td>
+                <a href="https://www.google.com/maps/place/Taski%2FTahfiz+ABIM/@4.4317797,114.0109838,17z/data=!4m10!1m2!2m1!1staski+abim+al+hidayah+miri!3m6!1s0x321f4ef78850d795:0xf726dcf723014cb3!8m2!3d4.4317797!4d114.0131725!15sChp0YXNraSBhYmltIGFsIGhpZGF5YWggbWlyaZIBF2VkdWNhdGlvbmFsX2luc3RpdHV0aW9u4AEA!16s%2Fg%2F11c605dgfv?entry=ttu&g_ep=EgoyMDI2MTExNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('TASKI ABIM Al Hidayah Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- PRIMARY 1 -->
+            <tr>
+              <td rowspan="2"><b>Primary</b></td>
+              <td>2013 – 2014<br><small style="color: var(--muted);">(Standard 1-2)</small></td>
+              <td class="school-photo-cell">
+                <img src="logo sk anchi.jpeg" alt="Primary School 1" class="school-img" onerror="this.src='https://placehold.co/150x100/d9c4f5/30233e?text=Primary+School+1'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="var img = document.getElementById('photoSkAnchi'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('SK Anchi Photo 📸');">
+                  📸 View Photo
+                </a>
+                <img id="photoSkAnchi" src="sk anchi.jpeg" alt="SK Anchi Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/e5d5f7/30233e?text=SK+Anchi+Photo'">
+              </td>
+              <td>
+                <strong>SK Anchi</strong><br>
+                <small style="color: var(--muted);">Miri, Sarawak</small>
+              </td>
+              <td>Primary Education</td>
+              <td>
+                <a href="https://www.google.com/maps/place/Anchi+National+Primary+School/@4.4280615,114.0074295,8a,75y,197.69h,90t/data=!3m7!1e1!3m5!1sGJg0QdnE3WlLWw5_Z2dpYg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DGJg0QdnE3WlLWw5_Z2dpYg%26yaw%3D197.69214!7i16384!8i8192!4m14!1m7!3m6!3m6!1s0x321f4efc7776e583:0x358d9f35d7864a4e!2sAnchi+National+Primary+School!8m2!3d4.4279454!4d114.0073885!16s%2Fg%2F122gqv6b!3m5!1s0x321f4efc7776e583:0x358d9f35d7864a4e!8m2!3d4.4279454!4d114.0073885!16s%2Fg%2F122gqv6b?entry=ttu&g_ep=EgoyMDI2MTExNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SK Anchi Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- PRIMARY 2 -->
+            <tr>
+              <td>2015 – 2018<br><small style="color: var(--muted);">(Standard 3-6)</small></td>
+              <td class="school-photo-cell">
+                <img src="logo skpp14(1).jpg" alt="Primary School 2" class="school-img" onerror="this.src='https://placehold.co/150x100/d9c4f5/30233e?text=Primary+School+2'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="var img = document.getElementById('photoSkpp14'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('SK Putrajaya Presint 14(1) Photo 📸');">
+                  📸 View Photo
+                </a>
+                <img id="photoSkpp14" src="skpp14(1).jpeg" alt="SKPP 14(1) Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/e5d5f7/30233e?text=SKPP+14(1)+Photo'">
+              </td>
+              <td>
+                <strong>SK Putrajaya Presint 14(1)</strong><br>
+                <small style="color: var(--muted);">Putrajaya</small>
+              </td>
+              <td>
+                Primary Education (<abbr title="Ujian Pencapaian Sekolah Rendah">UPSR</abbr>)<br>
+                <a href="javascript:void(0)" class="map-btn" onclick="var img = document.getElementById('upsrImgPreview'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('UPSR Result 📄');">
+                  📄 View Result
+                </a>
+                <br>
+                <img id="upsrImgPreview" src="result upsr.jpeg" alt="UPSR Result" style="display: none; max-width: 240px; margin-top: 8px; border-radius: 6px;">
+              </td>
+              <td>
+                <a href="https://www.google.com/maps/place/SK+Putrajaya+Presint+14(1)/@2.953996,101.7242803,17z/data=!3m1!4b1!4m6!3m5!1s0x31cdc9c9eeb55707:0xe259885d10f3de34!8m2!3d2.953996!4d101.7242803!16s%2Fg%2F113qbm6yx?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SK Putrajaya Presint 14(1) Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- SECONDARY 1 -->
+            <tr>
+              <td rowspan="2"><b>Secondary</b></td>
+              <td>2019 – 2021<br><small style="color: var(--muted);">(Form 1-3)</small></td>
+              <td class="school-photo-cell">
+                <img src="logo smkpp14(1).jpeg" alt="Secondary School" class="school-img" onerror="this.src='https://placehold.co/150x100/f2d9ef/30233e?text=Secondary+School'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="var img = document.getElementById('photoSmkpp14'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('SMK Putrajaya Presint 14(1) Photo 📸');">
+                  📸 View Photo
+                </a>
+                <img id="photoSmkpp14" src="smkpp14(1).jpeg" alt="SMKPP 14(1) Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/f2d9ef/30233e?text=SMKPP+14(1)+Photo'">
+              </td>
+              <td>
+                <strong>SMK Putrajaya Presint 14(1)</strong><br>
+                <small style="color: var(--muted);">Putrajaya</small>
+              </td>
+              <td>Secondary Education</td>
+              <td>
+                <a href="https://www.google.com/maps/place/SMK+Putrajaya+Presint+14+(1)/@2.9524591,101.7225472,17z/data=!3m1!4b1!4m6!3m5!1s0x31cdc9f67458c405:0x9441af2ec41bf69f!8m2!3d2.9524591!4d101.7225472!16s%2Fg%2F1ygbcjwln?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SMK Putrajaya Presint 14(1) 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- SECONDARY 2 -->
+            <tr>
+              <td>2022 – 2023<br><small style="color: var(--muted);">(Form 4-5)</small></td>
+              <td class="school-photo-cell">
+                <img src="logo smkbp.jpeg" alt="Secondary School 2" class="school-img" onerror="this.src='https://placehold.co/150x100/d9c4f5/30233e?text=Secondary+School+2'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="var img = document.getElementById('photoSmkbp'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('SMK Bandar Penawar Photo 📸');">
+                  📸 View Photo
+                </a>
+                <img id="photoSmkbp" src="smkbp.jpeg" alt="SMK Bandar Penawar Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/d9c4f5/30233e?text=SMKBP+Photo'">
+              </td>
+              <td>
+                <strong>SMK Bandar Penawar</strong><br>
+                <small style="color: var(--muted);">Bandar Penawar, Johor</small>
+              </td>
+              <td>
+                Secondary Education (<abbr title="Sijil Pelajaran Malaysia">SPM</abbr>)<br>
+                <a href="javascript:void(0)" class="map-btn" onclick="var img = document.getElementById('spmImgPreview'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('SPM Result 📄');">
+                  📄 View Result
+                </a>
+                <br>
+                <img id="spmImgPreview" src="result spm.jpeg" alt="SPM Result" style="display: none; max-width: 240px; margin-top: 8px; border-radius: 6px;">
+              </td>
+              <td>
+                <a href="https://www.google.com/maps/place/SMK+BANDAR+PENAWAR/@1.5872691,104.1459169,13z/data=!4m10!1m2!2m1!1ssmk+bandar+penawar+kota+tinggi!3m6!1s0x31da4d004ca57d2b:0xe850ec7b7e6fb556!8m2!3d1.5628313!4d104.2283755!15sCh5zbWsgYmFuZGFyIHBlbmF3YXIga290YSB0aW5nZ2mSARBzZWNvbmRhcnlfc2Nob29s4AEA!16s%2Fg%2F11vpp8q16n?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SMK Bandar Penawar Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- TERTIARY -->
+            <tr>
+              <td><b>Tertiary</b></td>
+              <td>2023 – Present</td>
+              <td class="school-photo-cell">
+                <img src="logo uitm.png" alt="University Campus" class="school-img" onerror="this.src='https://placehold.co/150x100/b99add/ffffff?text=UiTM+Campus'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="var img = document.getElementById('photoUitm'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('UiTM Segamat Photo 📸');">
+                  📸 View Photo
+                </a>
+                <img id="photoUitm" src="uitm class.jpeg" alt="UiTM Segamat Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/b99add/ffffff?text=UiTM+Segamat+Photo'">
+              </td>
+              <td>
+                <strong>Universiti Teknologi MARA (UiTM)</strong><br>
+                <small style="color: var(--muted);">Cawangan Johor, Kampus Segamat</small>
+              </td>
+              <td>Diploma in Information Management</td>
+              <td>
+                <a href="https://www.google.com/maps/place/UiTM+Cawangan+Johor,+Kampus+Segamat/@2.4879644,102.7267277,17z/data=!3m1!4b1!4m6!3m5!1s0x31ce2c6ce929a871:0xc0dfa5fe6922a589!8m2!3d2.4879644!4d102.7293026!16s%2Fg%2F187cd8bw?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('UiTM Segamat Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="back-top-wrap">
+        <a href="#top" class="anchor-btn">↑ Back to Top</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 4: EXPERIENCE -->
+  <div id="page-experience" class="page-content">
+    <section class="section-card">
+      <div class="section-heading">
+        <span class="kicker">Career &amp; Practical Journey</span>
+        <h2>Experience</h2>
+        <p>My journey so far</p>
+      </div>
+
+      <div class="experience-item">
+        <div class="exp-sub-header">
+          <h3>1. Internship</h3>
+          <span class="exp-meta">Kejora Development Holding Sdn. Bhd., Johor</span>
+        </div>
+
+        <div class="exp-gallery-strip">
+          <div class="exp-photo-card"><img src="gambar depan company.jpeg" alt="Internship moment 1"></div>
+          <div class="exp-photo-card"><img src="staff intern.jpeg" alt="Internship moment 2"></div>
+          <div class="exp-photo-card"><img src="separate filing ikut kategori booking.jpeg" alt="Internship moment 3"></div>
+          <div class="exp-photo-card"><img src="update file staff.jpeg" alt="Internship moment 4"></div>
+          <div class="exp-photo-card"><img src="filing intern.jpeg" alt="Internship moment 5"></div>
+          <div class="exp-photo-card"><img src="data entry intern.jpeg" alt="Internship moment 6"></div>
+        </div>
+
+        <div class="exp-columns">
+          <div class="exp-box">
+            <h3>What I Do</h3>
+            <ol>
+              <li>Incoming Correspondence &amp; Office Administration.</li>
+              <li>Asset Verification &amp; Inventory Stock Take.</li>
+              <li>Confidential HR Records &amp; File Management.</li>
+              <li>Booking Operations &amp; Excel Data Management.</li>
+              <li>Official Receipt Printing, Verification &amp; Financial Archiving.</li>
+            </ol>
+          </div>
+
+          <div class="exp-box">
+            <h3>What I Get</h3>
+            <ol>
+              <li>Built punctuality, discipline, and time management.</li>
+              <li>Enhanced Microsoft Word and Excel skills in data entry, formulas, file labelling, and accuracy.</li>
+              <li>Strengthened teamwork by cooperating across departments.</li>
+              <li>Improved polite and professional corporate communication skills.</li>
+              <li>Understood corporate workflows, confidential record handling, financial organization, and stock-taking as a foundation for information management roles.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="experience-item">
+        <div class="exp-sub-header">
+          <h3>2. Part-Time Job</h3>
+          <span class="exp-meta">Part-time Banquet Hotel The Westin Desaru Coast, Johor</span>
+        </div>
+
+        <div class="exp-gallery-strip">
+          <div class="exp-photo-card"><img src="me banquet pt.jpeg" alt="Banquet moment 1"></div>
+          <div class="exp-photo-card"><img src="banquet pt.jpeg" alt="Banquet moment 2"></div>
+          <div class="exp-photo-card"><img src="banquet pt1.jpeg" alt="Banquet moment 3"></div>
+          <div class="exp-photo-card"><img src="banquet pt2.jpeg" alt="Banquet moment 4"></div>
+          <div class="exp-photo-card"><img src="banquet pt3.jpeg" alt="Banquet moment 5"></div>
+          <div class="exp-photo-card"><img src="banquet pt4.jpeg" alt="Banquet moment 6"></div>
+        </div>
+
+        <div class="exp-columns">
+          <div class="exp-box">
+            <h3>What I Do</h3>
+            <ol>
+              <li>Set up tables, chairs, and event items.</li>
+              <li>Clean cutlery and set up dining tables.</li>
+              <li>Serve food, refill buffets, and pour drinks.</li>
+              <li>Welcome guests and help with their requests.</li>
+              <li>Clear dirty plates and tidy up the room after events.</li>
+            </ol>
+          </div>
+
+          <div class="exp-box">
+            <h3>What I Get</h3>
+            <ol>
+              <li>Improve my communication skills when talking to guests.</li>
+              <li>Manage my time better during busy events.</li>
+              <li>Get to improve social skills.</li>
+              <li>Learn proper 5-star hotel service and etiquette.</li>
+              <li>Become more confident when dealing with different types of people.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <br><hr class="section-divider">
+
+      <div class="experience-item">
+        <div class="exp-sub-header">
+          <h3>3. Club and Volunteering</h3>
+          <span class="exp-meta">Seketariat Rakan Muda and Community Service</span>
+        </div>
+        
+        <!-- Galeri Terpisah dalam Baris yang Sama (2 Kiri + 2 Kanan) -->
+        <div class="exp-split-gallery">
+          
+          <!-- Kiri: 2 Gambar Sekretariat Rakan Muda -->
+          <div class="exp-split-group">
+            <h4 class="exp-group-label">Sekretariat Rakan Muda</h4>
+            <div class="exp-split-row">
+              <div class="exp-photo-card">
+                <img src="srm1.jpeg" alt="Sekretariat Rakan Muda 1">
+              </div>
+              <div class="exp-photo-card">
+                <img src="srm2.jpeg" alt="Sekretariat Rakan Muda 2">
+              </div>
+            </div>
+          </div>
+
+          <!-- Pemisah Tengah -->
+          <div class="exp-vertical-divider"></div>
+
+          <!-- Kanan: 2 Gambar Community Service -->
+          <div class="exp-split-group">
+            <h4 class="exp-group-label">Community Service</h4>
+            <div class="exp-split-row">
+              <div class="exp-photo-card">
+                <img src="community service1.jpeg" alt="Community Service 1">
+              </div>
+              <div class="exp-photo-card">
+                <img src="community service2.jpeg" alt="Community Service 2">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- What I Do & What I Get-->
+        <div class="exp-columns">
+          <div class="exp-box">
+            <h3>What I Get From Seketariat Rakan Muda</h3>
+            <ol>
+              <li>Gained experience as the Penolong Ketua Program for the <abbr title="Seketariat Rakan muda">SRM</abbr> Annual General Meeting.</li>
+              <li>Gained experience as a committee member for the <abbr title="Sukan Antara Program">SUPRO</abbr> program with Jawatankuasa Sukan Pelajar (JSP).</li>
+              <li>Served as Exco Rakan Niaga in SRM and gained experience opening booths and dealing with suppliers.</li>
+            </ol>
+          </div>
+
+          <div class="exp-box">
+            <h3>What I Get From Community Service</h3>
+            <ol>
+              <li>Gained my first experience opening a sales booth to raise profit for community service.</li>
+              <li>Joined the "Rimbun Kasih Alam" activity at SK Gemereh, Segamat, which involved making clothes from recycled materials for the students.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="back-top-wrap">
+        <a href="#top" class="anchor-btn">↑ Back to Top</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 5: FAMILY -->
+  <div id="page-family" class="page-content">
+    <section class="section-card">
+      <div class="section-heading">
+        <div class="kicker">My Favourite People</div>
+        <h2>My Family</h2>
+        <p>Family is where love, support and memories begin.</p>
+      </div>
+
+      <div class="family-main-layout">
+
+        <!-- BAHAGIAN KIRI: FAMILY PHOTO (ATAS - IMAGE MAP) + 3 PARENTS (4:5) + 3 SIBLINGS (4:5) -->
+        <div class="family-photos-column">
+
+          <!-- 1. GAMBAR FAMILY PHOTO -->
+          <figure class="photo-card banner-photo">
+            <img id="familyBannerImg" src="family photo.jpeg" alt="Our Family Photo" usemap="#family-map"
+                 onerror="this.src='https://placehold.co/1000x562/e5d5f7/30233e?text=Family+Photo+(Landscape)'">
+            
+            <map name="family-map" id="familyMap">
+             <!-- GAMBAR KIRI (GAMBAR LAMA) -->
+              <!-- Me -->
+              <area shape="rect" coords="30,50,99,200" href="#parents-section"
+                    onmouseover="showFamilyPopup(event, 'Me (Nur Anisa Dayana Binti Alvani)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+
+              <!-- My dad -->
+              <area shape="rect" coords=120,100,225,160" href="#parents-section"
+                    onmouseover="showFamilyPopup(event, 'My dad (Alvani Bin Zainuddin)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+
+              <!-- My younger sister -->
+              <area shape="rect" coords="70,150,275,350" href="#siblings-section"
+                    onmouseover="showFamilyPopup(event, 'My younger sister (Anniyah Safirah Binti Alvani)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+
+              <!-- My mom -->
+              <area shape="rect" coords="270,40,380,180" href="#parents-section"
+                    onmouseover="showFamilyPopup(event, 'My mom (Saerah Binti Ibrahim)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+
+              <!-- My younger brother -->
+              <area shape="rect" coords="285,120,435,540" href="#siblings-section"
+                    onmouseover="showFamilyPopup(event, 'My younger brother (Mohamad Al-Iqqbal Bin Alvani)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+
+              <!-- My older brother -->
+              <area shape="rect" coords="380,40,498,485" href="#siblings-section"
+                    onmouseover="showFamilyPopup(event, 'My older brother (Mohamad Al-Danish Bin Alvani)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                   
+
+
+              <!-- GAMBAR KANAN -->
+              <!-- Ayah Saya (Kanan) -->
+              <area shape="rect" coords="520,135,708,555" href="#parents-section"
+                    
+                    onmouseover="showFamilyPopup(event, 'My dad 🤍')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+
+              <!-- Mak Saya (Kanan) -->
+              <area shape="rect" coords="655,155,758,465" href="#parents-section"
+                    
+                    onmouseover="showFamilyPopup(event, 'My mom 🌸')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+
+              <!-- Saya (Dayana - Kanan) -->
+              <area shape="rect" coords="735,148,808,445" href="#siblings-section"
+                    
+                    onmouseover="showFamilyPopup(event, 'Me ✨')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    onclick="showToast('Ini saya, Dayana! ✨')">
+
+              <!-- Abang Saya (Berkaca Mata - Kanan) -->
+              <area shape="rect" coords="785,135,885,515" href="#siblings-section"
+                    
+                    onmouseover="showFamilyPopup(event, 'My younger brother ✦')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                   
+
+              <!-- Adik Lelaki Saya (Paling Kanan) -->
+              <area shape="rect" coords="872,148,988,538" href="#siblings-section"
+                    
+                    onmouseover="showFamilyPopup(event, 'My brother ✿')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    
+            </map>
+
+            <figcaption class="photo-caption">
+              <strong> My Family Photos </strong>
+              A place called home 
+            </figcaption>
+          </figure>
+
+          <!-- 2. BAHAGIAN MY PARENTS (3 GAMBAR 4:5) -->
+          <div>
+            <h3 id="parents-section" class="group-header">♡ My Parents</h3>
+            <div class="three-photo-grid">
+              <figure class="photo-card">
+                <img src="parents1.jpeg" alt="My Parents 1"
+                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Parents+1+(4:5)'">
+                <figcaption class="photo-caption">
+                  <strong>My Dad</strong>
+                  My first hero
+                </figcaption>
+              </figure>
+
+              <figure class="photo-card">
+                <img src="parents2.jpeg" alt="My Parents 2"
+                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Parents+2+(4:5)'">
+                <figcaption class="photo-caption">
+                  <strong>My Parents</strong>
+                  My biggest support system
+                </figcaption>
+              </figure>
+
+              <figure class="photo-card">
+                <img src="parents3.jpeg" alt="My Parents 3"
+                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Parents+3+(4:5)'">
+                <figcaption class="photo-caption">
+                  <strong>My Mom</strong>
+                  My forever best friend
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- 3. BAHAGIAN MY SIBLINGS (3 GAMBAR 4:5) -->
+          <div>
+            <h3 id="siblings-section" class="group-header">✿ My Siblings</h3>
+            <div class="three-photo-grid">
+              <figure class="photo-card">
+                <img src="sibling1.jpeg" alt="My Siblings 1"
+                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Siblings+1+(4:5)'">
+                <figcaption class="photo-caption">
+                  <strong>My Siblings</strong>
+                  My older brother, me, my younger brother, and lastly my younger sister who returned to Allah at the age of 5 (Al-Fatihah)
+                </figcaption>
+              </figure>
+
+              <figure class="photo-card">
+                <img src="sibling2.jpeg" alt="My Siblings 2"
+                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Siblings+2+(4:5)'">
+                <figcaption class="photo-caption">
+                  <strong>Eid Mubarak Moment</strong>
+                  Still the same bond, just a little older
+                </figcaption>
+              </figure>
+
+              <figure class="photo-card">
+                <img src="sibling3.jpeg" alt="My Siblings 3"
+                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Siblings+3+(4:5)'">
+                <figcaption class="photo-caption">
+                  <strong>Siblings Reunite</strong>
+                  Dropping me back off at college
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- BAHAGIAN TEPI (KANAN): SHORT VIDEO MENEGAK (9:16) -->
+        <aside class="family-side-media">
+          <div class="floating-hearts">♡ ✿ ✧</div>
+          <h3>Family Quote</h3>
+          <p> Same roots, endless memories 🌳🤍</p>
+
+          <video autoplay loop muted playsinline controls
+                 poster="https://placehold.co/360x640/e5d5f7/30233e?text=Family+Video+(9:16)">
+            <source src="family quote.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </aside>
+
+      </div>
+
+      <div class="back-top-wrap">
+        <a href="#top" class="anchor-btn">↑ Back to Top</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 6: GALLERY -->
+  <div id="page-gallery" class="page-content">
+    <section class="section-card">
+      <div class="section-heading">
+        <div class="kicker">Captured Memories</div>
+        <h2>My Gallery</h2>
+        <p>A few favourite snapshots from my life, sorted by category.</p>
+      </div>
+
+      <!-- BUTANG PILIH KATEGORI -->
+      <div class="gallery-filter-bar" role="tablist" aria-label="Gallery categories">
+        <button type="button" class="filter-btn active" onclick="filterCategory('all', this)">All Categories ✦</button>
+        <button type="button" class="filter-btn" onclick="filterCategory('scenery', this)">The View 📸</button>
+        <button type="button" class="filter-btn" onclick="filterCategory('cats', this)">My Cats 🐾</button>
+        <button type="button" class="filter-btn" onclick="filterCategory('friends', this)">My Friends ♡</button>
+        <button type="button" class="filter-btn" onclick="filterCategory('myself', this)">Myself ✨</button>
+      </div>
+
+      <!-- KATEGORI 1: VIEW -->
+      <div class="gallery-category-group first-group" data-group="scenery">
+        <div class="gallery-category-header">
+          <h3>The View 📸</h3>
+          <span class="gallery-category-count">8 Photos</span>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item ratio-4-5">
+            <img src="gallery2.jpeg" alt="Sunset evening walk" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Scenery+1+(4:5)'">
+            <figcaption>Cafe hunting at Melaka with my friends ✦</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="gallery9.jpeg" alt="Beach holiday trip" onerror="this.src='https://placehold.co/400x500/cbb2eb/30233e?text=Scenery+2+(4:5)'">
+            <figcaption>At Resort Tuna Maya, Desaru Beach 🌊</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="gallery10.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Scenery+3+(4:5)'">
+            <figcaption>Bascule bridge in Terengganu</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="gallery11.jpeg" alt="Evening view" onerror="this.src='https://placehold.co/400x500/f2d9ef/30233e?text=Scenery+4+(4:5)'">
+            <figcaption>Going Puteri Beach at Melaka with my friends</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="gallery.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Scenery+5+(6:19)'">
+            <figcaption>At Melaka City</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="gallery1.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Scenery+6+(6:19)'">
+            <figcaption>Melaka River Cruise</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="gallery5.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Scenery+7+(6:19)'">
+            <figcaption>Window view from my room at Zamrud</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="gallery3.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Scenery+8+(6:19)'">
+            <figcaption>At Tanjung Balau Beach, Johor</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- KATEGORI 2: CATS -->
+      <div class="gallery-category-group" data-group="cats">
+        <div class="gallery-category-header">
+          <h3>My Cats 🐾</h3>
+          <span class="gallery-category-count">8 Photos</span>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item ratio-4-5">
+            <img src="cat1.jpeg" alt="Cute cat 1" onerror="this.src='https://placehold.co/400x500/f2d9ef/30233e?text=Cat+1+(4:5)'">
+            <figcaption>Sitting upright on my lap🐾</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="cat2.jpeg" alt="Cute cat 2" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Cat+2+(4:5)'">
+            <figcaption>Waiting patiently for treats ♡</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="cat3.jpeg" alt="Cute cat 3" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Cat+3+(4:5)'">
+            <figcaption>Mid-chill on the bed💤</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="cat4.jpeg" alt="Cute cat 4" onerror="this.src='https://placehold.co/400x500/cbb2eb/30233e?text=Cat+4+(4:5)'">
+            <figcaption>Croissant mode 💤</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="cat5.jpeg" alt="Cute cat 5" onerror="this.src='https://placehold.co/400x500/f2d9ef/30233e?text=Cat+5+(4:5)'">
+            <figcaption>Kitten resting on a woven chair 🐾</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="cat6.jpeg" alt="Cute cat 6" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Cat+6+(4:5)'">
+            <figcaption>Tiny newborn kittens 🥹🤍</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="cat7.jpeg" alt="Cute cat 7" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Cat+7+(4:5)'">
+            <figcaption>Proud mom cat looking up at the camera ✨</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="cat8.jpeg" alt="Cute cat 8" onerror="this.src='https://placehold.co/400x500/cbb2eb/30233e?text=Cat+8+(4:5)'">
+            <figcaption>Full house, full hearts 🐾🤍</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- KATEGORI 3: FRIENDS -->
+      <div class="gallery-category-group" data-group="friends">
+        <div class="gallery-category-header">
+          <h3>My Friends ♡</h3>
+          <span class="gallery-category-count">8 Photos</span>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item ratio-4-5">
+            <img src="friend3.jpeg" alt="Campus life with friends" onerror="this.src='https://placehold.co/400x500/f2d9ef/30233e?text=Friends+1+(4:5)'">
+            <figcaption>My Forever old Friends ♡</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="friend.jpeg" alt="Cafe hopping with friends" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Friends+2+(4:5)'">
+            <figcaption>My highschool friends ✨</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="friend1.jpeg" alt="Weekend hangout" onerror="this.src='https://placehold.co/400x500/b99add/ffffff?text=Friends+3+(4:5)'">
+            <figcaption>My group assignment since Semester 1 ✿</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="friend2.jpeg" alt="Memories with friends" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Friends+4+(4:5)'">
+            <figcaption>My girls classmates ✨</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="friend4.jpeg" alt="Friends moment 5" onerror="this.src='https://placehold.co/180x570/f2d9ef/30233e?text=Friends+5+(6:19)'">
+            <figcaption>My close friends at University ♡</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="friend5.jpeg" alt="Friends moment 6" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Friends+6+(6:19)'">
+            <figcaption>Chaos comes in threes 😂🤍</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="friend6.jpeg" alt="Friends moment 7" onerror="this.src='https://placehold.co/180x570/b99add/ffffff?text=Friends+7+(6:19)'">
+            <figcaption>My intern Friends ✦</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="friend7.jpeg" alt="Friends moment 8" onerror="this.src='https://placehold.co/180x570/d9c4f5/30233e?text=Friends+8+(6:19)'">
+            <figcaption>Trip to Malacca with them 💗</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- KATEGORI 4: MYSELF -->
+      <div class="gallery-category-group" data-group="myself">
+        <div class="gallery-category-header">
+          <h3>✨ Myself</h3>
+          <span class="gallery-category-count">8 Photos</span>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item ratio-4-5">
+            <img src="myself4.jpeg" alt="Personal portrait 1" onerror="this.src='https://placehold.co/400x500/b99add/ffffff?text=Myself+1+(4:5)'">
+            <figcaption>Love this makeup on me ✨</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="myself5.jpeg" alt="Personal portrait 2" onerror="this.src='https://placehold.co/400x500/f5e1f4/30233e?text=Myself+2+(4:5)'">
+            <figcaption>My favourite person take this picture 🌸</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="myself6.jpeg" alt="Personal portrait 3" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Myself+3+(4:5)'">
+            <figcaption>Love take photoboth with my favurite person 💗</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="myself7.jpeg" alt="Personal portrait 4" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Myself+4+(4:5)'">
+            <figcaption>Masquerade Theme ✦</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="myself.jpeg" alt="Personal portrait 5" onerror="this.src='https://placehold.co/180x570/b99add/ffffff?text=Myself+5+(6:19)'">
+            <figcaption>Cafe hunting at Malacca ♡</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="myself1.jpeg" alt="Personal portrait 6" onerror="this.src='https://placehold.co/180x570/f5e1f4/30233e?text=Myself+6+(6:19)'">
+            <figcaption>Love take picture of my outfit ♡</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="myself2.jpeg" alt="Personal portrait 7" onerror="this.src='https://placehold.co/180x570/d9c4f5/30233e?text=Myself+7+(6:19)'">
+            <figcaption>Me in Kebaya ✿</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="myself3.jpeg" alt="Personal portrait 8" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Myself+8+(6:19)'">
+            <figcaption>Love selfies ⟡ </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="back-top-wrap">
+        <a href="#top" class="anchor-btn">↑ Back to Top</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- WIDGET JAM & TARIKH -->
+  <div class="cute-clock-widget" aria-live="off">
+    <div class="date-box">
+      <span>🗓️</span> <span id="currentDate">-- --- ----</span>
+    </div>
+    <div class="divider">•</div>
+    <div class="time-box">
+      <span>⏰</span> <span id="currentTime">--:--:--</span>
+    </div>
+  </div>
+
+</main>
+
+<!-- ELEMEN POPUP UNTUK HOVER IMAGE MAP -->
+<div id="familyHoverPopup" class="family-hover-popup"></div>
+
+<div id="toastNotification" class="toast-notification" role="status">
+  Welcome to Dayana's Website! ✨
+</div>
+
+<footer>
+  <div class="footer-socials" aria-label="Social media links">
+    <a class="footer-social-link" href="https://wa.me/601120756350" target="_blank" rel="noopener noreferrer" title="WhatsApp Me" aria-label="WhatsApp" onclick="showToast('Opening WhatsApp in new tab! 💬')">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.458 3.474 1.328 4.988L2 22l5.188-1.359a9.93 9.93 0 0 0 4.843 1.258h.004c5.515 0 9.969-4.454 9.969-9.969A9.934 9.934 0 0 0 19.08 4.92 9.903 9.903 0 0 0 12.031 2zm5.816 14.265c-.246.695-1.43 1.328-1.984 1.41-.508.074-1.148.105-1.852-.117-.429-.137-.976-.32-1.679-.625-2.953-1.274-4.883-4.246-5.031-4.442-.145-.195-1.203-1.598-1.203-3.047 0-1.45.758-2.164 1.027-2.457.27-.293.59-.367.785-.367.196 0 .391.004.563.012.18.008.422-.07.66.504.246.59.836 2.039.91 2.187.074.149.121.321.023.516-.097.195-.148.32-.293.492-.148.172-.312.383-.445.516-.148.148-.305.308-.133.605.172.293.766 1.262 1.645 2.043 1.132 1.008 2.086 1.32 2.383 1.469.293.148.464.125.636-.074.172-.196.738-.859.934-1.153.195-.293.391-.246.66-.148.27.098 1.719.812 2.012.961.293.148.488.222.562.344.074.125.074.715-.172 1.41z"/>
+      </svg>
+    </a>
+
+    <a class="footer-social-link" href="https://www.tiktok.com/@nrddayyana" target="_blank" rel="noopener noreferrer" title="Follow on TikTok" aria-label="TikTok" onclick="showToast('Opening TikTok in new tab! 🎵')">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+      </svg>
+    </a>
+
+    <a class="footer-social-link" href="https://www.instagram.com/nrddayyana/" target="_blank" rel="noopener noreferrer" title="Follow on Instagram" aria-label="Instagram" onclick="showToast('Opening Instagram in new tab! ✨')">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+      </svg>
+    </a>
+  </div>
+
+  <p>Made with ♡ by <b>Dayana</b></p>
+  <p>IMD318 • Personal Website</p>
+  <p>© <span id="year"></span> All rights reserved.</p>
+</footer>
+
+<script>
+let toastTimer;
+function showToast(message) {
+  const toast = document.getElementById("toastNotification");
+  if (!toast) return;
+  toast.textContent = message;
+  toast.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => {
+    toast.classList.remove("show");
+  }, 3000);
+}
+
+// Fungsi Pop-up Hover untuk Image Map Keluarga
+const familyPopup = document.getElementById("familyHoverPopup");
+
+function showFamilyPopup(e, text) {
+  if (!familyPopup) return;
+  familyPopup.textContent = text;
+  familyPopup.classList.add("visible");
+  moveFamilyPopup(e);
+}
+
+function moveFamilyPopup(e) {
+  if (!familyPopup) return;
+  familyPopup.style.left = e.clientX + "px";
+  familyPopup.style.top = e.clientY + "px";
+}
+
+function hideFamilyPopup() {
+  if (!familyPopup) return;
+  familyPopup.classList.remove("visible");
+}
+
+// Fungsi Melaraskan Koordinat Image Map Secara Automatik Mengikut Saiz Skrin
+function resizeFamilyImageMap() {
+  const img = document.getElementById("familyBannerImg");
+  const map = document.getElementById("familyMap");
+  if (!img || !map) return;
+
+  const baseWidth = 1000;
+  const baseHeight = 562;
+  const currentWidth = img.clientWidth;
+  const currentHeight = img.clientHeight;
+
+  if (!currentWidth || !currentHeight) return;
+
+  const scaleX = currentWidth / baseWidth;
+  const scaleY = currentHeight / baseHeight;
+
+  const areas = map.getElementsByTagName("area");
+  for (let area of areas) {
+    if (!area.dataset.origCoords) {
+      area.dataset.origCoords = area.getAttribute("coords");
+    }
+    const orig = area.dataset.origCoords.split(",").map(Number);
+    const scaled = [
+      Math.round(orig[0] * scaleX),
+      Math.round(orig[1] * scaleY),
+      Math.round(orig[2] * scaleX),
+      Math.round(orig[3] * scaleY)
+    ];
+    area.setAttribute("coords", scaled.join(","));
+  }
+}
+
+function navigateTo(pageId, pageName) {
+  const pages = document.querySelectorAll('.page-content');
+  pages.forEach(page => {
+    page.classList.remove('active-page');
+  });
+
+  const targetPage = document.getElementById('page-' + pageId);
+  if (targetPage) {
+    targetPage.classList.add('active-page');
+  }
+
+  const navLinks = document.querySelectorAll('.nav-links a');
+  navLinks.forEach(link => {
+    link.classList.remove('active');
+  });
+
+  const activeNav = document.getElementById('nav-' + pageId);
+  if (activeNav) {
+    activeNav.classList.add('active');
+  }
+
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  const navList = document.getElementById("navLinks");
+  const menuToggle = document.getElementById("menuToggle");
+  navList.classList.remove("open");
+  menuToggle.setAttribute("aria-expanded", "false");
+
+  if (pageId === 'family') {
+    setTimeout(resizeFamilyImageMap, 50);
+  }
+
+  if (pageName) {
+    showToast("Viewing: " + pageName + " ✦");
+  }
+}
+
+function filterCategory(category, clickedBtn) {
+  const buttons = document.querySelectorAll('.filter-btn');
+  buttons.forEach(btn => btn.classList.remove('active'));
+  if (clickedBtn) {
+    clickedBtn.classList.add('active');
+  }
+
+  const groups = document.querySelectorAll('.gallery-category-group');
+  groups.forEach(group => {
+    const groupName = group.getAttribute('data-group');
+    if (category === 'all' || groupName === category) {
+      group.classList.remove('hide-group');
+    } else {
+      group.classList.add('hide-group');
+    }
+  });
+}
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+});
+
+function updateClockAndDate() {
+  const now = new Date();
+  const options = { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' };
+  document.getElementById("currentDate").textContent = now.toLocaleDateString('en-GB', options);
+  document.getElementById("currentTime").textContent = now.toLocaleTimeString();
+}
+updateClockAndDate();
+setInterval(updateClockAndDate, 1000);
+
+window.addEventListener("load", () => {
+  resizeFamilyImageMap();
+  const hour = new Date().getHours();
+  let greeting = "Welcome to Dayana's Space! ✨";
+  if (hour < 12) greeting = "Good Morning! Welcome to Dayana's Website ☀️";
+  else if (hour < 18) greeting = "Good Afternoon! Enjoy exploring my space 🌸";
+  else greeting = "Good Evening! Thanks for visiting my website 🌙";
+
+  setTimeout(() => showToast(greeting), 600);
+});
+
+window.addEventListener("resize", resizeFamilyImageMap);
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
