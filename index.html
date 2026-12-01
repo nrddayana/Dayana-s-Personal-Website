@@ -4,8 +4,978 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>My Personal Website | Nur Anisa Dayana</title>
+<link rel="stylesheet" href="style.css">
+</head>
 
-<style>
+<body id="top">
+
+<!-- TOP BANNER -->
+<header class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">A Little Space About Me</div>
+    <h1 id="pageTitle">Welcome to Dayana's Website!</h1>
+  </div>
+</header>
+
+<!-- MARQUEE BAWAH BANNER -->
+<div class="marquee-bar">
+  <marquee>⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹</marquee>
+</div>
+
+<!-- NAVIGATION MENU -->
+<div class="nav-wrap">
+  <nav class="navbar container" aria-label="Main navigation">
+    <a class="brand" onclick="navigateTo('home', 'Home Page')">MY SPACE ✦</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">
+      ☰ Menu
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" onclick="navigateTo('home', 'Home Page')" id="nav-home" class="active">Home Page</a></li>
+      <li><a href="#biodata" onclick="navigateTo('biodata', 'Biodata')" id="nav-biodata">Biodata</a></li>
+      <li><a href="#education" onclick="navigateTo('education', 'Education')" id="nav-education">Education</a></li>
+      <li><a href="#experience" onclick="navigateTo('experience', 'Experience')" id="nav-experience">Experience</a></li>
+      <li><a href="#family" onclick="navigateTo('family', 'Family')" id="nav-family">Family</a></li>
+      <li><a href="#gallery" onclick="navigateTo('gallery', 'Gallery')" id="nav-gallery">Gallery</a></li>
+    </ul>
+  </nav>
+</div>
+
+<main class="container">
+
+  <!-- PAGE 1: HOME PAGE -->
+  <div id="page-home" class="page-content active-page">
+    <section class="section-card">
+      <div class="section-heading">
+        <h2>Welcome to My Personal Website &gt;⩊&lt;</h2>
+        <p>Here's a short introduction to know about me!</p>
+      </div>
+
+      <div class="anchor-nav">
+        <a href="#intro-section" class="anchor-btn">↓ About Me</a>
+        <a href="#music-section" class="anchor-btn">↓ Favourite Music</a>
+      </div>
+
+      <div class="intro-grid" id="intro-section">
+        <div class="portrait-frame">
+          <img src="images/gambar diri.jpg" alt="My personal portrait" onerror="this.style.display='none'; this.parentElement.style.minHeight='350px';">
+        </div>
+
+        <div class="intro-copy">
+          <div class="hello">Hello There! I'm</div>
+          <h3> ݁ . ⊹ ₊ ݁. DAYANA ݁₊ ⊹ . ݁ </h3>
+          <p>
+            Hi everyone! My name is Dayana, and I'm currently a Diploma in Information Management student at UiTM Segamat, Johor.<br><br>
+            I would describe myself as an ambivert, quiet and easygoing person. During my free time, I enjoy watching Korean dramas, listening to music, and spending time with my favourite people.<br><br>
+            My goal is to continue my studies until I graduate with a degree and make my parents proud. One of my biggest motivation is my parents, and I hope one day I can repay all their sacrifices and provide them with a better life soon. That's a little bit about me. Nice to meet you all!💗
+          </p>
+
+          <pre class="aesthetic-quote">✦ Quote for my life: "Follow the flow" ✦</pre>
+        </div>
+      </div>
+
+      <div class="home-music" id="music-section">
+        <div class="section-heading">
+          <h2>My Favourite Music ♫</h2>
+          <p>Soundtrack for my day &gt;ᴗ&lt; </p>
+        </div>
+
+        <div class="music-panel">
+          <img src="images/gambar lagu rose.jpg" alt="ROSÉ Number One Girl Cover" class="album-art-img">
+
+          <div>
+            <h3>Number One Girl</h3>
+            <p>By ROSÉ</p>
+            <audio controls preload="metadata">
+              <source src="audio/lagu number one girl.mp3" type="audio/mpeg">
+              Your browser does not support the audio element.
+            </audio>
+            <p class="music-note">
+              I just like this song because it makes me feel understood, especially when I<br>
+              just want to be someone's first choice without having ask for it.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="back-top-wrap">
+        <a href="#top" class="anchor-btn">↑ Back to Top</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 2: BIODATA -->
+  <div id="page-biodata" class="page-content">
+    <section class="section-card">
+      <div class="section-heading">
+        <div class="kicker">A Few Facts About Me</div>
+        <h2>My Biodata</h2>
+        <p>Some basic information about myself.</p>
+      </div>
+
+      <div class="biodata-grid">
+        <div class="info-item">
+          <span>Full Name</span>
+          <strong>Nur Anisa Dayana Binti Alvani</strong>
+        </div>
+        <div class="info-item">
+          <span>Nickname</span>
+          <strong>Dayana </strong>
+        </div>
+        <div class="info-item">
+          <span>Date of Birth</span>
+          <strong>4<sup>th</sup> May 2006</strong>
+        </div>
+        <div class="info-item">
+          <span>Place of Birth</span>
+          <strong>Hospital Sultanah Aminah, Johor</strong>
+        </div>
+        <div class="info-item">
+          <span>Hometown</span>
+          <strong>Jasin, Melaka<br>Kota Tinggi, Johor</strong>
+        </div>
+        <div class="info-item">
+          <span>Number of Siblings</span>
+          <strong>Total is 3 and I'm the middle one</strong>
+        </div>
+      </div>
+
+      <div class="lists-container">
+        <div class="list-box">
+          <h3>Things I Enjoy ♡</h3>
+          <ul class="custom-marker-list">
+            <li>Watching Korean dramas</li>
+            <li>Listening to musics</li>
+            <li>Doing my makeup and take pictures</li>
+            <li>Exploring cozy cafes with friends (and staying hydrated with H<sub>2</sub>O!)</li>
+          </ul>
+        </div>
+
+        <div class="list-box">
+          <h3>My Top Life Goals 🎯 </h3>
+          <ol class="styled-order-list">
+            <li>Graduate with <b>First Class Honours</b></li>
+            <li>Make my parents proud of my achievements</li>
+            <li>Travel to my dream destinations around the world</li>
+            <li>Make more money</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="back-top-wrap">
+        <a href="#top" class="anchor-btn">↑ Back to Top</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 3: EDUCATION -->
+  <div id="page-education" class="page-content">
+    <section class="section-card">
+      <div class="section-heading">
+        <div class="kicker">My Learning Journey</div>
+        <h2>Education Background</h2>
+        <p>Every institution has shaped who I am today.</p>
+      </div>
+
+      <div class="table-scroll">
+        <table class="edu-table">
+          <thead>
+            <tr>
+              <th rowspan="2">Level Education</th>
+              <th rowspan="2">Year / Period</th>
+              <th colspan="2" style="text-align: center;">Institution Details</th>
+              <th rowspan="2">Programme / Result</th>
+              <th rowspan="2">Location Map</th>
+            </tr>
+            <tr>
+              <th>School / Campus Photo</th>
+              <th>Institution Name</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- KINDERGARTEN -->
+            <tr>
+              <td><b>Kindergarten</b></td>
+              <td>2010 – 2012<br><small style="color: var(--muted);">(Age 4-6)</small></td>
+              <td class="school-photo-cell">
+                <img src="images/logo taski abim.jpeg" alt="Kindergarten" class="school-img" onerror="this.src='https://placehold.co/200x200/d9c4f5/30233e?text=Kindergarten'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="toggleElementById('photoTaski', 'TASKI ABIM Photo 📸')">
+                  📸 View Photo
+                </a>
+                <img id="photoTaski" src="images/taski abim.jpeg" alt="TASKI ABIM Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/e5d5f7/30233e?text=TASKI+ABIM+Photo'">
+              </td>
+              <td>
+                <strong>TASKI ABIM Al Hidayah</strong><br>
+                <small style="color: var(--muted);">Miri, Sarawak</small>
+              </td>
+              <td>Preschool</td>
+              <td>
+                <a href="https://www.google.com/maps/place/Taski%2FTahfiz+ABIM/@4.4317797,114.0109838,17z/data=!4m10!1m2!2m1!1staski+abim+al+hidayah+miri!3m6!1s0x321f4ef78850d795:0xf726dcf723014cb3!8m2!3d4.4317797!4d114.0131725!15sChp0YXNraSBhYmltIGFsIGhpZGF5YWggbWlyaZIBF2VkdWNhdGlvbmFsX2luc3RpdHV0aW9u4AEA!16s%2Fg%2F11c605dgfv?entry=ttu&g_ep=EgoyMDI2MTExNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('TASKI ABIM Al Hidayah Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- PRIMARY 1 -->
+            <tr>
+              <td rowspan="2"><b>Primary</b></td>
+              <td>2013 – 2014<br><small style="color: var(--muted);">(Standard 1-2)</small></td>
+              <td class="school-photo-cell">
+                <img src="images/logo sk anchi.jpeg" alt="Primary School 1" class="school-img" onerror="this.src='https://placehold.co/150x100/d9c4f5/30233e?text=Primary+School+1'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="toggleElementById('photoSkAnchi', 'SK Anchi Photo 📸')">
+                  📸 View Photo
+                </a>
+                <img id="photoSkAnchi" src="images/sk anchi.jpeg" alt="SK Anchi Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/e5d5f7/30233e?text=SK+Anchi+Photo'">
+              </td>
+              <td>
+                <strong>SK Anchi</strong><br>
+                <small style="color: var(--muted);">Miri, Sarawak</small>
+              </td>
+              <td>Primary Education</td>
+              <td>
+                <a href="https://www.google.com/maps/place/Anchi+National+Primary+School/@4.4280615,114.0074295,8a,75y,197.69h,90t/data=!3m7!1e1!3m5!1sGJg0QdnE3WlLWw5_Z2dpYg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DGJg0QdnE3WlLWw5_Z2dpYg%26yaw%3D197.69214!7i16384!8i8192!4m14!1m7!3m6!3m6!1s0x321f4efc7776e583:0x358d9f35d7864a4e!2sAnchi+National+Primary+School!8m2!3d4.4279454!4d114.0073885!16s%2Fg%2F122gqv6b!3m5!1s0x321f4efc7776e583:0x358d9f35d7864a4e!8m2!3d4.4279454!4d114.0073885!16s%2Fg%2F122gqv6b?entry=ttu&g_ep=EgoyMDI2MTExNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SK Anchi Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- PRIMARY 2 -->
+            <tr>
+              <td>2015 – 2018<br><small style="color: var(--muted);">(Standard 3-6)</small></td>
+              <td class="school-photo-cell">
+                <img src="images/logo skpp14(1).jpg" alt="Primary School 2" class="school-img" onerror="this.src='https://placehold.co/150x100/d9c4f5/30233e?text=Primary+School+2'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="toggleElementById('photoSkpp14', 'SK Putrajaya Presint 14(1) Photo 📸')">
+                  📸 View Photo
+                </a>
+                <img id="photoSkpp14" src="images/skpp14(1).jpeg" alt="SKPP 14(1) Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/e5d5f7/30233e?text=SKPP+14(1)+Photo'">
+              </td>
+              <td>
+                <strong>SK Putrajaya Presint 14(1)</strong><br>
+                <small style="color: var(--muted);">Putrajaya</small>
+              </td>
+              <td>
+                Primary Education (<abbr title="Ujian Pencapaian Sekolah Rendah">UPSR</abbr>)<br>
+                <a href="javascript:void(0)" class="map-btn" onclick="toggleElementById('upsrImgPreview', 'UPSR Result 📄')">
+                  📄 View Result
+                </a>
+                <br>
+                <img id="upsrImgPreview" src="images/result upsr.jpeg" alt="UPSR Result" style="display: none; max-width: 240px; margin-top: 8px; border-radius: 6px;">
+              </td>
+              <td>
+                <a href="https://www.google.com/maps/place/SK+Putrajaya+Presint+14(1)/@2.953996,101.7242803,17z/data=!3m1!4b1!4m6!3m5!1s0x31cdc9c9eeb55707:0xe259885d10f3de34!8m2!3d2.953996!4d101.7242803!16s%2Fg%2F113qbm6yx?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SK Putrajaya Presint 14(1) Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- SECONDARY 1 -->
+            <tr>
+              <td rowspan="2"><b>Secondary</b></td>
+              <td>2019 – 2021<br><small style="color: var(--muted);">(Form 1-3)</small></td>
+              <td class="school-photo-cell">
+                <img src="images/logo smkpp14(1).jpeg" alt="Secondary School" class="school-img" onerror="this.src='https://placehold.co/150x100/f2d9ef/30233e?text=Secondary+School'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="toggleElementById('photoSmkpp14', 'SMK Putrajaya Presint 14(1) Photo 📸')">
+                  📸 View Photo
+                </a>
+                <img id="photoSmkpp14" src="images/smkpp14(1).jpeg" alt="SMKPP 14(1) Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/f2d9ef/30233e?text=SMKPP+14(1)+Photo'">
+              </td>
+              <td>
+                <strong>SMK Putrajaya Presint 14(1)</strong><br>
+                <small style="color: var(--muted);">Putrajaya</small>
+              </td>
+              <td>Secondary Education</td>
+              <td>
+                <a href="https://www.google.com/maps/place/SMK+Putrajaya+Presint+14+(1)/@2.9524591,101.7225472,17z/data=!3m1!4b1!4m6!3m5!1s0x31cdc9f67458c405:0x9441af2ec41bf69f!8m2!3d2.9524591!4d101.7225472!16s%2Fg%2F1ygbcjwln?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SMK Putrajaya Presint 14(1) 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- SECONDARY 2 -->
+            <tr>
+              <td>2022 – 2023<br><small style="color: var(--muted);">(Form 4-5)</small></td>
+              <td class="school-photo-cell">
+                <img src="images/logo smkbp.jpeg" alt="Secondary School 2" class="school-img" onerror="this.src='https://placehold.co/150x100/d9c4f5/30233e?text=Secondary+School+2'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="toggleElementById('photoSmkbp', 'SMK Bandar Penawar Photo 📸')">
+                  📸 View Photo
+                </a>
+                <img id="photoSmkbp" src="images/smkbp.jpeg" alt="SMK Bandar Penawar Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/d9c4f5/30233e?text=SMKBP+Photo'">
+              </td>
+              <td>
+                <strong>SMK Bandar Penawar</strong><br>
+                <small style="color: var(--muted);">Bandar Penawar, Johor</small>
+              </td>
+              <td>
+                Secondary Education (<abbr title="Sijil Pelajaran Malaysia">SPM</abbr>)<br>
+                <a href="javascript:void(0)" class="map-btn" onclick="toggleElementById('spmImgPreview', 'SPM Result 📄')">
+                  📄 View Result
+                </a>
+                <br>
+                <img id="spmImgPreview" src="images/result spm.jpeg" alt="SPM Result" style="display: none; max-width: 240px; margin-top: 8px; border-radius: 6px;">
+              </td>
+              <td>
+                <a href="https://www.google.com/maps/place/SMK+BANDAR+PENAWAR/@1.5872691,104.1459169,13z/data=!4m10!1m2!2m1!1ssmk+bandar+penawar+kota+tinggi!3m6!1s0x31da4d004ca57d2b:0xe850ec7b7e6fb556!8m2!3d1.5628313!4d104.2283755!15sCh5zbWsgYmFuZGFyIHBlbmF3YXIga290YSB0aW5nZ2mSARBzZWNvbmRhcnlfc2Nob29s4AEA!16s%2Fg%2F11vpp8q16n?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SMK Bandar Penawar Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+
+            <!-- TERTIARY -->
+            <tr>
+              <td><b>Tertiary</b></td>
+              <td>2023 – Present</td>
+              <td class="school-photo-cell">
+                <img src="images/logo uitm.png" alt="University Campus" class="school-img" onerror="this.src='https://placehold.co/150x100/b99add/ffffff?text=UiTM+Campus'">
+                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="toggleElementById('photoUitm', 'UiTM Segamat Photo 📸')">
+                  📸 View Photo
+                </a>
+                <img id="photoUitm" src="images/uitm class.jpeg" alt="UiTM Segamat Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/b99add/ffffff?text=UiTM+Segamat+Photo'">
+              </td>
+              <td>
+                <strong>Universiti Teknologi MARA (UiTM)</strong><br>
+                <small style="color: var(--muted);">Cawangan Johor, Kampus Segamat</small>
+              </td>
+              <td>Diploma in Information Management</td>
+              <td>
+                <a href="https://www.google.com/maps/place/UiTM+Cawangan+Johor,+Kampus+Segamat/@2.4879644,102.7267277,17z/data=!3m1!4b1!4m6!3m5!1s0x31ce2c6ce929a871:0xc0dfa5fe6922a589!8m2!3d2.4879644!4d102.7293026!16s%2Fg%2F187cd8bw?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('UiTM Segamat Map 📍')">
+                  📍 View Map
+                </a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="back-top-wrap">
+        <a href="#top" class="anchor-btn">↑ Back to Top</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 4: EXPERIENCE -->
+  <div id="page-experience" class="page-content">
+    <section class="section-card">
+      <div class="section-heading">
+        <span class="kicker">Career &amp; Practical Journey</span>
+        <h2>Experience</h2>
+        <p>My journey so far</p>
+      </div>
+
+      <div class="experience-item">
+        <div class="exp-sub-header">
+          <h3>1. Internship</h3>
+          <span class="exp-meta">Kejora Development Holding Sdn. Bhd., Johor</span>
+        </div>
+
+        <div class="exp-gallery-strip">
+          <div class="exp-photo-card"><img src="images/gambar depan company.jpeg" alt="Internship moment 1"></div>
+          <div class="exp-photo-card"><img src="images/staff intern.jpeg" alt="Internship moment 2"></div>
+          <div class="exp-photo-card"><img src="images/separate filing ikut kategori booking.jpeg" alt="Internship moment 3"></div>
+          <div class="exp-photo-card"><img src="images/update file staff.jpeg" alt="Internship moment 4"></div>
+          <div class="exp-photo-card"><img src="images/filing intern.jpeg" alt="Internship moment 5"></div>
+          <div class="exp-photo-card"><img src="images/data entry intern.jpeg" alt="Internship moment 6"></div>
+        </div>
+
+        <div class="exp-columns">
+          <div class="exp-box">
+            <h3>What I Do</h3>
+            <ol>
+              <li>Incoming Correspondence &amp; Office Administration.</li>
+              <li>Asset Verification &amp; Inventory Stock Take.</li>
+              <li>Confidential HR Records &amp; File Management.</li>
+              <li>Booking Operations &amp; Excel Data Management.</li>
+              <li>Official Receipt Printing, Verification &amp; Financial Archiving.</li>
+            </ol>
+          </div>
+
+          <div class="exp-box">
+            <h3>What I Get</h3>
+            <ol>
+              <li>Built punctuality, discipline, and time management.</li>
+              <li>Enhanced Microsoft Word and Excel skills in data entry, formulas, file labelling, and accuracy.</li>
+              <li>Strengthened teamwork by cooperating across departments.</li>
+              <li>Improved polite and professional corporate communication skills.</li>
+              <li>Understood corporate workflows, confidential record handling, financial organization, and stock-taking as a foundation for information management roles.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="experience-item">
+        <div class="exp-sub-header">
+          <h3>2. Part-Time Job</h3>
+          <span class="exp-meta">Part-time Banquet Hotel The Westin Desaru Coast, Johor</span>
+        </div>
+
+        <div class="exp-gallery-strip">
+          <div class="exp-photo-card"><img src="images/me banquet pt.jpeg" alt="Banquet moment 1"></div>
+          <div class="exp-photo-card"><img src="images/banquet pt.jpeg" alt="Banquet moment 2"></div>
+          <div class="exp-photo-card"><img src="images/banquet pt1.jpeg" alt="Banquet moment 3"></div>
+          <div class="exp-photo-card"><img src="images/banquet pt2.jpeg" alt="Banquet moment 4"></div>
+          <div class="exp-photo-card"><img src="images/banquet pt3.jpeg" alt="Banquet moment 5"></div>
+          <div class="exp-photo-card"><img src="images/banquet pt4.jpeg" alt="Banquet moment 6"></div>
+        </div>
+
+        <div class="exp-columns">
+          <div class="exp-box">
+            <h3>What I Do</h3>
+            <ol>
+              <li>Set up tables, chairs, and event items.</li>
+              <li>Clean cutlery and set up dining tables.</li>
+              <li>Serve food, refill buffets, and pour drinks.</li>
+              <li>Welcome guests and help with their requests.</li>
+              <li>Clear dirty plates and tidy up the room after events.</li>
+            </ol>
+          </div>
+
+          <div class="exp-box">
+            <h3>What I Get</h3>
+            <ol>
+              <li>Improve my communication skills when talking to guests.</li>
+              <li>Manage my time better during busy events.</li>
+              <li>Get to improve social skills.</li>
+              <li>Learn proper 5-star hotel service and etiquette.</li>
+              <li>Become more confident when dealing with different types of people.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <br><hr class="section-divider">
+
+      <div class="experience-item">
+        <div class="exp-sub-header">
+          <h3>3. Club and Volunteering</h3>
+          <span class="exp-meta">Seketariat Rakan Muda and Community Service</span>
+        </div>
+
+        <!-- Galeri Terpisah dalam Baris yang Sama (2 Kiri + 2 Kanan) -->
+        <div class="exp-split-gallery">
+
+          <!-- Kiri: 2 Gambar Sekretariat Rakan Muda -->
+          <div class="exp-split-group">
+            <h4 class="exp-group-label">Sekretariat Rakan Muda</h4>
+            <div class="exp-split-row">
+              <div class="exp-photo-card">
+                <img src="images/srm1.jpeg" alt="Sekretariat Rakan Muda 1">
+              </div>
+              <div class="exp-photo-card">
+                <img src="images/srm2.jpeg" alt="Sekretariat Rakan Muda 2">
+              </div>
+            </div>
+          </div>
+
+          <!-- Pemisah Tengah -->
+          <div class="exp-vertical-divider"></div>
+
+          <!-- Kanan: 2 Gambar Community Service -->
+          <div class="exp-split-group">
+            <h4 class="exp-group-label">Community Service</h4>
+            <div class="exp-split-row">
+              <div class="exp-photo-card">
+                <img src="images/community service1.jpeg" alt="Community Service 1">
+              </div>
+              <div class="exp-photo-card">
+                <img src="images/community service2.jpeg" alt="Community Service 2">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- What I Do & What I Get-->
+        <div class="exp-columns">
+          <div class="exp-box">
+            <h3>What I Get From Seketariat Rakan Muda</h3>
+            <ol>
+              <li>Gained experience as the Penolong Ketua Program for the <abbr title="Seketariat Rakan muda">SRM</abbr> Annual General Meeting.</li>
+              <li>Gained experience as a committee member for the <abbr title="Sukan Antara Program">SUPRO</abbr> program with Jawatankuasa Sukan Pelajar (JSP).</li>
+              <li>Served as Exco Rakan Niaga in SRM and gained experience opening booths and dealing with suppliers.</li>
+            </ol>
+          </div>
+
+          <div class="exp-box">
+            <h3>What I Get From Community Service</h3>
+            <ol>
+              <li>Gained my first experience opening a sales booth to raise profit for community service.</li>
+              <li>Joined the "Rimbun Kasih Alam" activity at SK Gemereh, Segamat, which involved making clothes from recycled materials for the students.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <div class="back-top-wrap">
+        <a href="#top" class="anchor-btn">↑ Back to Top</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 5: FAMILY -->
+  <div id="page-family" class="page-content">
+    <section class="section-card">
+      <div class="section-heading">
+        <div class="kicker">My Favourite People</div>
+        <h2>My Family</h2>
+        <p>Family is where love, support and memories begin.</p>
+      </div>
+
+      <div class="family-main-layout">
+
+        <!-- BAHAGIAN KIRI: FAMILY PHOTO (ATAS - IMAGE MAP) + 3 PARENTS (4:5) + 3 SIBLINGS (4:5) -->
+        <div class="family-photos-column">
+
+          <!-- 1. GAMBAR FAMILY PHOTO -->
+          <figure class="photo-card banner-photo">
+            <img id="familyBannerImg" src="images/family photo.jpeg" alt="Our Family Photo" usemap="#family-map"
+                 onerror="this.src='https://placehold.co/1000x562/e5d5f7/30233e?text=Family+Photo+(Landscape)'">
+
+            <map name="family-map" id="familyMap">
+              <!-- GAMBAR KIRI (GAMBAR LAMA) -->
+              <!-- Me -->
+              <area shape="rect" coords="30,50,99,200" href="#parents-section"
+                    onmouseover="showFamilyPopup(event, 'Me (Nur Anisa Dayana Binti Alvani)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()">
+
+              <!-- My dad -->
+              <area shape="rect" coords="120,100,225,160" href="#parents-section"
+                    onmouseover="showFamilyPopup(event, 'My dad (Alvani Bin Zainuddin)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()">
+
+              <!-- My younger sister -->
+              <area shape="rect" coords="70,150,275,350" href="#siblings-section"
+                    onmouseover="showFamilyPopup(event, 'My younger sister (Anniyah Safirah Binti Alvani)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()">
+
+              <!-- My mom -->
+              <area shape="rect" coords="270,40,380,180" href="#parents-section"
+                    onmouseover="showFamilyPopup(event, 'My mom (Saerah Binti Ibrahim)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()">
+
+              <!-- My younger brother -->
+              <area shape="rect" coords="285,120,435,540" href="#siblings-section"
+                    onmouseover="showFamilyPopup(event, 'My younger brother (Mohamad Al-Iqqbal Bin Alvani)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()">
+
+              <!-- My older brother -->
+              <area shape="rect" coords="380,40,498,485" href="#siblings-section"
+                    onmouseover="showFamilyPopup(event, 'My older brother (Mohamad Al-Danish Bin Alvani)')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()">
+
+              <!-- GAMBAR KANAN -->
+              <!-- Ayah Saya (Kanan) -->
+              <area shape="rect" coords="520,135,708,555" href="#parents-section"
+                    onmouseover="showFamilyPopup(event, 'My dad 🤍')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()">
+
+              <!-- Mak Saya (Kanan) -->
+              <area shape="rect" coords="655,155,758,465" href="#parents-section"
+                    onmouseover="showFamilyPopup(event, 'My mom 🌸')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()">
+
+              <!-- Saya (Dayana - Kanan) -->
+              <area shape="rect" coords="735,148,808,445" href="#siblings-section"
+                    onmouseover="showFamilyPopup(event, 'Me ✨')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()"
+                    onclick="showToast('Ini saya, Dayana! ✨')">
+
+              <!-- Abang Saya (Berkaca Mata - Kanan) -->
+              <area shape="rect" coords="785,135,885,515" href="#siblings-section"
+                    onmouseover="showFamilyPopup(event, 'My younger brother ✦')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()">
+
+              <!-- Adik Lelaki Saya (Paling Kanan) -->
+              <area shape="rect" coords="872,148,988,538" href="#siblings-section"
+                    onmouseover="showFamilyPopup(event, 'My brother ✿')"
+                    onmousemove="moveFamilyPopup(event)"
+                    onmouseout="hideFamilyPopup()">
+            </map>
+
+            <figcaption class="photo-caption">
+              <strong> My Family Photos </strong>
+              A place called home
+            </figcaption>
+          </figure>
+
+          <!-- 2. BAHAGIAN MY PARENTS (3 GAMBAR 4:5) -->
+          <div>
+            <h3 id="parents-section" class="group-header">♡ My Parents</h3>
+            <div class="three-photo-grid">
+              <figure class="photo-card">
+                <img src="images/parents1.jpeg" alt="My Parents 1"
+                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Parents+1+(4:5)'">
+                <figcaption class="photo-caption">
+                  <strong>My Dad</strong>
+                  My first hero
+                </figcaption>
+              </figure>
+
+              <figure class="photo-card">
+                <img src="images/parents2.jpeg" alt="My Parents 2"
+                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Parents+2+(4:5)'">
+                <figcaption class="photo-caption">
+                  <strong>My Parents</strong>
+                  My biggest support system
+                </figcaption>
+              </figure>
+
+              <figure class="photo-card">
+                <img src="images/parents3.jpeg" alt="My Parents 3"
+                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Parents+3+(4:5)'">
+                <figcaption class="photo-caption">
+                  <strong>My Mom</strong>
+                  My forever best friend
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- 3. BAHAGIAN MY SIBLINGS (3 GAMBAR 4:5) -->
+          <div>
+            <h3 id="siblings-section" class="group-header">✿ My Siblings</h3>
+            <div class="three-photo-grid">
+              <figure class="photo-card">
+                <img src="images/sibling1.jpeg" alt="My Siblings 1"
+                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Siblings+1+(4:5)'">
+                <figcaption class="photo-caption">
+                  <strong>My Siblings</strong>
+                  My older brother, me, my younger brother, and lastly my younger sister who returned to Allah at the age of 5 (Al-Fatihah)
+                </figcaption>
+              </figure>
+
+              <figure class="photo-card">
+                <img src="images/sibling2.jpeg" alt="My Siblings 2"
+                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Siblings+2+(4:5)'">
+                <figcaption class="photo-caption">
+                  <strong>Eid Mubarak Moment</strong>
+                  Still the same bond, just a little older
+                </figcaption>
+              </figure>
+
+              <figure class="photo-card">
+                <img src="images/sibling3.jpeg" alt="My Siblings 3"
+                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Siblings+3+(4:5)'">
+                <figcaption class="photo-caption">
+                  <strong>Siblings Reunite</strong>
+                  Dropping me back off at college
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- BAHAGIAN TEPI (KANAN): SHORT VIDEO MENEGAK (9:16) -->
+        <aside class="family-side-media">
+          <div class="floating-hearts">♡ ✿ ✧</div>
+          <h3>Family Quote</h3>
+          <p> Same roots, endless memories 🌳🤍</p>
+
+          <video autoplay loop muted playsinline controls
+                 poster="https://placehold.co/360x640/e5d5f7/30233e?text=Family+Video+(9:16)">
+            <source src="video/family quote.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </aside>
+
+      </div>
+
+      <div class="back-top-wrap">
+        <a href="#top" class="anchor-btn">↑ Back to Top</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- PAGE 6: GALLERY -->
+  <div id="page-gallery" class="page-content">
+    <section class="section-card">
+      <div class="section-heading">
+        <div class="kicker">Captured Memories</div>
+        <h2>My Gallery</h2>
+        <p>A few favourite snapshots from my life, sorted by category.</p>
+      </div>
+
+      <!-- BUTANG PILIH KATEGORI -->
+      <div class="gallery-filter-bar" role="tablist" aria-label="Gallery categories">
+        <button type="button" class="filter-btn active" onclick="filterCategory('all', this)">All Categories ✦</button>
+        <button type="button" class="filter-btn" onclick="filterCategory('scenery', this)">The View 📸</button>
+        <button type="button" class="filter-btn" onclick="filterCategory('cats', this)">My Cats 🐾</button>
+        <button type="button" class="filter-btn" onclick="filterCategory('friends', this)">My Friends ♡</button>
+        <button type="button" class="filter-btn" onclick="filterCategory('myself', this)">Myself ✨</button>
+      </div>
+
+      <!-- KATEGORI 1: VIEW -->
+      <div class="gallery-category-group first-group" data-group="scenery">
+        <div class="gallery-category-header">
+          <h3>The View 📸</h3>
+          <span class="gallery-category-count">8 Photos</span>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/gallery2.jpeg" alt="Sunset evening walk" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Scenery+1+(4:5)'">
+            <figcaption>Cafe hunting at Melaka with my friends ✦</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/gallery9.jpeg" alt="Beach holiday trip" onerror="this.src='https://placehold.co/400x500/cbb2eb/30233e?text=Scenery+2+(4:5)'">
+            <figcaption>At Resort Tuna Maya, Desaru Beach 🌊</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/gallery10.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Scenery+3+(4:5)'">
+            <figcaption>Bascule bridge in Terengganu</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/gallery11.jpeg" alt="Evening view" onerror="this.src='https://placehold.co/400x500/f2d9ef/30233e?text=Scenery+4+(4:5)'">
+            <figcaption>Going Puteri Beach at Melaka with my friends</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="images/gallery.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Scenery+5+(6:19)'">
+            <figcaption>At Melaka City</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="images/gallery1.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Scenery+6+(6:19)'">
+            <figcaption>Melaka River Cruise</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="images/gallery5.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Scenery+7+(6:19)'">
+            <figcaption>Window view from my room at Zamrud</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="images/gallery3.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Scenery+8+(6:19)'">
+            <figcaption>At Tanjung Balau Beach, Johor</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- KATEGORI 2: CATS -->
+      <div class="gallery-category-group" data-group="cats">
+        <div class="gallery-category-header">
+          <h3>My Cats 🐾</h3>
+          <span class="gallery-category-count">8 Photos</span>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/cat1.jpeg" alt="Cute cat 1" onerror="this.src='https://placehold.co/400x500/f2d9ef/30233e?text=Cat+1+(4:5)'">
+            <figcaption>Sitting upright on my lap🐾</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/cat2.jpeg" alt="Cute cat 2" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Cat+2+(4:5)'">
+            <figcaption>Waiting patiently for treats ♡</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/cat3.jpeg" alt="Cute cat 3" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Cat+3+(4:5)'">
+            <figcaption>Mid-chill on the bed💤</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/cat4.jpeg" alt="Cute cat 4" onerror="this.src='https://placehold.co/400x500/cbb2eb/30233e?text=Cat+4+(4:5)'">
+            <figcaption>Croissant mode 💤</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/cat5.jpeg" alt="Cute cat 5" onerror="this.src='https://placehold.co/400x500/f2d9ef/30233e?text=Cat+5+(4:5)'">
+            <figcaption>Kitten resting on a woven chair 🐾</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/cat6.jpeg" alt="Cute cat 6" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Cat+6+(4:5)'">
+            <figcaption>Tiny newborn kittens 🥹🤍</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/cat7.jpeg" alt="Cute cat 7" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Cat+7+(4:5)'">
+            <figcaption>Proud mom cat looking up at the camera ✨</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/cat8.jpeg" alt="Cute cat 8" onerror="this.src='https://placehold.co/400x500/cbb2eb/30233e?text=Cat+8+(4:5)'">
+            <figcaption>Full house, full hearts 🐾🤍</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- KATEGORI 3: FRIENDS -->
+      <div class="gallery-category-group" data-group="friends">
+        <div class="gallery-category-header">
+          <h3>My Friends ♡</h3>
+          <span class="gallery-category-count">8 Photos</span>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/friend3.jpeg" alt="Campus life with friends" onerror="this.src='https://placehold.co/400x500/f2d9ef/30233e?text=Friends+1+(4:5)'">
+            <figcaption>My Forever old Friends ♡</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/friend.jpeg" alt="Cafe hopping with friends" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Friends+2+(4:5)'">
+            <figcaption>My highschool friends ✨</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/friend1.jpeg" alt="Weekend hangout" onerror="this.src='https://placehold.co/400x500/b99add/ffffff?text=Friends+3+(4:5)'">
+            <figcaption>My group assignment since Semester 1 ✿</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/friend2.jpeg" alt="Memories with friends" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Friends+4+(4:5)'">
+            <figcaption>My girls classmates ✨</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="images/friend4.jpeg" alt="Friends moment 5" onerror="this.src='https://placehold.co/180x570/f2d9ef/30233e?text=Friends+5+(6:19)'">
+            <figcaption>My close friends at University ♡</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="images/friend5.jpeg" alt="Friends moment 6" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Friends+6+(6:19)'">
+            <figcaption>Chaos comes in threes 😂🤍</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="images/friend6.jpeg" alt="Friends moment 7" onerror="this.src='https://placehold.co/180x570/b99add/ffffff?text=Friends+7+(6:19)'">
+            <figcaption>My intern Friends ✦</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="images/friend7.jpeg" alt="Friends moment 8" onerror="this.src='https://placehold.co/180x570/d9c4f5/30233e?text=Friends+8+(6:19)'">
+            <figcaption>Trip to Malacca with them 💗</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <!-- KATEGORI 4: MYSELF -->
+      <div class="gallery-category-group" data-group="myself">
+        <div class="gallery-category-header">
+          <h3>✨ Myself</h3>
+          <span class="gallery-category-count">8 Photos</span>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/myself4.jpeg" alt="Personal portrait 1" onerror="this.src='https://placehold.co/400x500/b99add/ffffff?text=Myself+1+(4:5)'">
+            <figcaption>Love this makeup on me ✨</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/myself5.jpeg" alt="Personal portrait 2" onerror="this.src='https://placehold.co/400x500/f5e1f4/30233e?text=Myself+2+(4:5)'">
+            <figcaption>My favourite person take this picture 🌸</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/myself6.jpeg" alt="Personal portrait 3" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Myself+3+(4:5)'">
+            <figcaption>Love take photoboth with my favurite person 💗</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-4-5">
+            <img src="images/myself7.jpeg" alt="Personal portrait 4" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Myself+4+(4:5)'">
+            <figcaption>Masquerade Theme ✦</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="images/myself.jpeg" alt="Personal portrait 5" onerror="this.src='https://placehold.co/180x570/b99add/ffffff?text=Myself+5+(6:19)'">
+            <figcaption>Cafe hunting at Malacca ♡</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="images/myself1.jpeg" alt="Personal portrait 6" onerror="this.src='https://placehold.co/180x570/f5e1f4/30233e?text=Myself+6+(6:19)'">
+            <figcaption>Love take picture of my outfit ♡</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="images/myself2.jpeg" alt="Personal portrait 7" onerror="this.src='https://placehold.co/180x570/d9c4f5/30233e?text=Myself+7+(6:19)'">
+            <figcaption>Me in Kebaya ✿</figcaption>
+          </figure>
+
+          <figure class="gallery-item ratio-6-19">
+            <img src="images/myself3.jpeg" alt="Personal portrait 8" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Myself+8+(6:19)'">
+            <figcaption>Love selfies ⟡ </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="back-top-wrap">
+        <a href="#top" class="anchor-btn">↑ Back to Top</a>
+      </div>
+    </section>
+  </div>
+
+  <!-- WIDGET JAM & TARIKH -->
+  <div class="cute-clock-widget" aria-live="off">
+    <div class="date-box">
+      <span>🗓️</span> <span id="currentDate">-- --- ----</span>
+    </div>
+    <div class="divider">•</div>
+    <div class="time-box">
+      <span>⏰</span> <span id="currentTime">--:--:--</span>
+    </div>
+  </div>
+
+</main>
+
+<!-- ELEMEN POPUP UNTUK HOVER IMAGE MAP -->
+<div id="familyHoverPopup" class="family-hover-popup"></div>
+
+<div id="toastNotification" class="toast-notification" role="status">
+  Welcome to Dayana's Website! ✨
+</div>
+
+<footer>
+  <div class="footer-socials" aria-label="Social media links">
+    <a class="footer-social-link" href="https://wa.me/601120756350" target="_blank" rel="noopener noreferrer" title="WhatsApp Me" aria-label="WhatsApp" onclick="showToast('Opening WhatsApp in new tab! 💬')">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.458 3.474 1.328 4.988L2 22l5.188-1.359a9.93 9.93 0 0 0 4.843 1.258h.004c5.515 0 9.969-4.454 9.969-9.969A9.934 9.934 0 0 0 19.08 4.92 9.903 9.903 0 0 0 12.031 2zm5.816 14.265c-.246.695-1.43 1.328-1.984 1.41-.508.074-1.148.105-1.852-.117-.429-.137-.976-.32-1.679-.625-2.953-1.274-4.883-4.246-5.031-4.442-.145-.195-1.203-1.598-1.203-3.047 0-1.45.758-2.164 1.027-2.457.27-.293.59-.367.785-.367.196 0 .391.004.563.012.18.008.422-.07.66.504.246.59.836 2.039.91 2.187.074.149.121.321.023.516-.097.195-.148.32-.293.492-.148.172-.312.383-.445.516-.148.148-.305.308-.133.605.172.293.766 1.262 1.645 2.043 1.132 1.008 2.086 1.32 2.383 1.469.293.148.464.125.636-.074.172-.196.738-.859.934-1.153.195-.293.391-.246.66-.148.27.098 1.719.812 2.012.961.293.148.488.222.562.344.074.125.074.715-.172 1.41z"/>
+      </svg>
+    </a>
+
+    <a class="footer-social-link" href="https://www.tiktok.com/@nrddayyana" target="_blank" rel="noopener noreferrer" title="Follow on TikTok" aria-label="TikTok" onclick="showToast('Opening TikTok in new tab! 🎵')">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+      </svg>
+    </a>
+
+    <a class="footer-social-link" href="https://www.instagram.com/nrddayyana/" target="_blank" rel="noopener noreferrer" title="Follow on Instagram" aria-label="Instagram" onclick="showToast('Opening Instagram in new tab! ✨')">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+      </svg>
+    </a>
+  </div>
+
+  <p>Made with ♡ by <b>Dayana</b></p>
+  <p>IMD318 • Personal Website</p>
+  <p>© <span id="year"></span> All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+```[cite: 2]
+
+---
+
+### 2. `style.css`
+
+```css
 :root {
   --lavender: #d9c4f5;
   --lilac: #b99add;
@@ -57,7 +1027,7 @@ img { max-width: 100%; display: block; }
   color: white;
   background:
     linear-gradient(115deg, rgba(23,19,30,.62), rgba(65,43,92,.48)),
-    url("background home page.jpeg") center/cover no-repeat;
+    url("images/background home page.jpeg") center/cover no-repeat;
   isolation: isolate;
 }
 
@@ -1260,986 +2230,15 @@ footer p {
   .music-panel { grid-template-columns: 1fr; text-align: center; }
   .album-art-img { margin: auto; }
 }
-</style>
-</head>
+```[cite: 2]
 
-<body id="top">
+---
 
-<!-- TOP BANNER -->
-<header class="hero">
-  <div class="hero-content">
-    <div class="eyebrow">A Little Space About Me</div>
-    <h1 id="pageTitle">Welcome to Dayana's Website!</h1>
-  </div>
-</header>
+### 3. `script.js`
 
-<!-- MARQUEE BAWAH BANNER -->
-<div class="marquee-bar">
-  <marquee>⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹</marquee>
-</div>
-
-<!-- NAVIGATION MENU -->
-<div class="nav-wrap">
-  <nav class="navbar container" aria-label="Main navigation">
-    <a class="brand" onclick="navigateTo('home', 'Home Page')">MY SPACE ✦</a>
-
-    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">
-      ☰ Menu
-    </button>
-
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#home" onclick="navigateTo('home', 'Home Page')" id="nav-home" class="active">Home Page</a></li>
-      <li><a href="#biodata" onclick="navigateTo('biodata', 'Biodata')" id="nav-biodata">Biodata</a></li>
-      <li><a href="#education" onclick="navigateTo('education', 'Education')" id="nav-education">Education</a></li>
-      <li><a href="#experience" onclick="navigateTo('experience', 'Experience')" id="nav-experience">Experience</a></li>
-      <li><a href="#family" onclick="navigateTo('family', 'Family')" id="nav-family">Family</a></li>
-      <li><a href="#gallery" onclick="navigateTo('gallery', 'Gallery')" id="nav-gallery">Gallery</a></li>
-    </ul>
-  </nav>
-</div>
-
-<main class="container">
-
-  <!-- PAGE 1: HOME PAGE -->
-  <div id="page-home" class="page-content active-page">
-    <section class="section-card">
-      <div class="section-heading">
-        <h2>Welcome to My Personal Website &gt;⩊&lt;</h2>
-        <p>Here's a short introduction to know about me!</p>
-      </div>
-
-      <div class="anchor-nav">
-        <a href="#intro-section" class="anchor-btn">↓ About Me</a>
-        <a href="#music-section" class="anchor-btn">↓ Favourite Music</a>
-      </div>
-
-      <div class="intro-grid" id="intro-section">
-        <div class="portrait-frame">
-          <img src="images/gambar diri.jpg" alt="My personal portrait" onerror="this.style.display='none'; this.parentElement.style.minHeight='350px';">
-        </div>
-
-        <div class="intro-copy">
-          <div class="hello">Hello There! I'm</div>
-          <h3> ݁ . ⊹ ₊ ݁. DAYANA ݁₊ ⊹ . ݁ </h3>
-          <p>
-            Hi everyone! My name is Dayana, and I'm currently a Diploma in Information Management student at UiTM Segamat, Johor.<br><br>
-            I would describe myself as an ambivert, quiet and easygoing person. During my free time, I enjoy watching Korean dramas, listening to music, and spending time with my favourite people.<br><br>
-            My goal is to continue my studies until I graduate with a degree and make my parents proud. One of my biggest motivation is my parents, and I hope one day I can repay all their sacrifices and provide them with a better life soon. That's a little bit about me. Nice to meet you all!💗
-          </p>
-
-          <pre class="aesthetic-quote">✦ Quote for my life: "Follow the flow" ✦</pre>
-        </div>
-      </div>
-
-      <div class="home-music" id="music-section">
-        <div class="section-heading">
-          <h2>My Favourite Music ♫</h2>
-          <p>Soundtrack for my day &gt;ᴗ&lt; </p>
-        </div>
-
-        <div class="music-panel">
-          <img src="gambar lagu rose.jpg" alt="ROSÉ Number One Girl Cover" class="album-art-img">
-
-          <div>
-            <h3>Number One Girl</h3>
-            <p>By ROSÉ</p>
-            <audio controls preload="metadata">
-              <source src="lagu number one girl.mp3" type="audio/mpeg">
-              Your browser does not support the audio element.
-            </audio>
-            <p class="music-note">
-              I just like this song because it makes me feel understood, especially when I<br>
-              just want to be someone's first choice without having ask for it.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="back-top-wrap">
-        <a href="#top" class="anchor-btn">↑ Back to Top</a>
-      </div>
-    </section>
-  </div>
-
-  <!-- PAGE 2: BIODATA -->
-  <div id="page-biodata" class="page-content">
-    <section class="section-card">
-      <div class="section-heading">
-        <div class="kicker">A Few Facts About Me</div>
-        <h2>My Biodata</h2>
-        <p>Some basic information about myself.</p>
-      </div>
-
-      <div class="biodata-grid">
-        <div class="info-item">
-          <span>Full Name</span>
-          <strong>Nur Anisa Dayana Binti Alvani</strong>
-        </div>
-        <div class="info-item">
-          <span>Nickname</span>
-          <strong>Dayana </strong>
-        </div>
-        <div class="info-item">
-          <span>Date of Birth</span>
-          <strong>4<sup>th</sup> May 2006</strong>
-        </div>
-        <div class="info-item">
-          <span>Place of Birth</span>
-          <strong>Hospital Sultanah Aminah, Johor</strong>
-        </div>
-        <div class="info-item">
-          <span>Hometown</span>
-          <strong>Jasin, Melaka<br>Kota Tinggi, Johor</strong>
-        </div>
-        <div class="info-item">
-          <span>Number of Siblings</span>
-          <strong>Total is 3 and I'm the middle one</strong>
-        </div>
-      </div>
-
-      <div class="lists-container">
-        <div class="list-box">
-          <h3>Things I Enjoy ♡</h3>
-          <ul class="custom-marker-list">
-            <li>Watching Korean dramas</li>
-            <li>Listening to musics</li>
-            <li>Doing my makeup and take pictures</li>
-            <li>Exploring cozy cafes with friends (and staying hydrated with H<sub>2</sub>O!)</li>
-          </ul>
-        </div>
-
-        <div class="list-box">
-          <h3>My Top Life Goals 🎯 </h3>
-          <ol class="styled-order-list">
-            <li>Graduate with <b>First Class Honours</b></li>
-            <li>Make my parents proud of my achievements</li>
-            <li>Travel to my dream destinations around the world</li>
-            <li>Make more money</li>
-          </ol>
-        </div>
-      </div>
-
-      <div class="back-top-wrap">
-        <a href="#top" class="anchor-btn">↑ Back to Top</a>
-      </div>
-    </section>
-  </div>
-
-  <!-- PAGE 3: EDUCATION -->
-  <div id="page-education" class="page-content">
-    <section class="section-card">
-      <div class="section-heading">
-        <div class="kicker">My Learning Journey</div>
-        <h2>Education Background</h2>
-        <p>Every institution has shaped who I am today.</p>
-      </div>
-
-      <div class="table-scroll">
-        <table class="edu-table">
-          <thead>
-            <tr>
-              <th rowspan="2">Level Education</th>
-              <th rowspan="2">Year / Period</th>
-              <th colspan="2" style="text-align: center;">Institution Details</th>
-              <th rowspan="2">Programme / Result</th>
-              <th rowspan="2">Location Map</th>
-            </tr>
-            <tr>
-              <th>School / Campus Photo</th>
-              <th>Institution Name</th>
-            </tr>
-          </thead>
-          <tbody>
-            <!-- KINDERGARTEN -->
-            <tr>
-              <td><b>Kindergarten</b></td>
-              <td>2010 – 2012<br><small style="color: var(--muted);">(Age 4-6)</small></td>
-              <td class="school-photo-cell">
-                <img src="logo taski abim.jpeg" alt="Kindergarten" class="school-img" onerror="this.src='https://placehold.co/200x200/d9c4f5/30233e?text=Kindergarten'">
-                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="var img = document.getElementById('photoTaski'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('TASKI ABIM Photo 📸');">
-                  📸 View Photo
-                </a>
-                <img id="photoTaski" src="taski abim.jpeg" alt="TASKI ABIM Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/e5d5f7/30233e?text=TASKI+ABIM+Photo'">
-              </td>
-              <td>
-                <strong>TASKI ABIM Al Hidayah</strong><br>
-                <small style="color: var(--muted);">Miri, Sarawak</small>
-              </td>
-              <td>Preschool</td>
-              <td>
-                <a href="https://www.google.com/maps/place/Taski%2FTahfiz+ABIM/@4.4317797,114.0109838,17z/data=!4m10!1m2!2m1!1staski+abim+al+hidayah+miri!3m6!1s0x321f4ef78850d795:0xf726dcf723014cb3!8m2!3d4.4317797!4d114.0131725!15sChp0YXNraSBhYmltIGFsIGhpZGF5YWggbWlyaZIBF2VkdWNhdGlvbmFsX2luc3RpdHV0aW9u4AEA!16s%2Fg%2F11c605dgfv?entry=ttu&g_ep=EgoyMDI2MTExNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('TASKI ABIM Al Hidayah Map 📍')">
-                  📍 View Map
-                </a>
-              </td>
-            </tr>
-
-            <!-- PRIMARY 1 -->
-            <tr>
-              <td rowspan="2"><b>Primary</b></td>
-              <td>2013 – 2014<br><small style="color: var(--muted);">(Standard 1-2)</small></td>
-              <td class="school-photo-cell">
-                <img src="logo sk anchi.jpeg" alt="Primary School 1" class="school-img" onerror="this.src='https://placehold.co/150x100/d9c4f5/30233e?text=Primary+School+1'">
-                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="var img = document.getElementById('photoSkAnchi'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('SK Anchi Photo 📸');">
-                  📸 View Photo
-                </a>
-                <img id="photoSkAnchi" src="sk anchi.jpeg" alt="SK Anchi Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/e5d5f7/30233e?text=SK+Anchi+Photo'">
-              </td>
-              <td>
-                <strong>SK Anchi</strong><br>
-                <small style="color: var(--muted);">Miri, Sarawak</small>
-              </td>
-              <td>Primary Education</td>
-              <td>
-                <a href="https://www.google.com/maps/place/Anchi+National+Primary+School/@4.4280615,114.0074295,8a,75y,197.69h,90t/data=!3m7!1e1!3m5!1sGJg0QdnE3WlLWw5_Z2dpYg!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DGJg0QdnE3WlLWw5_Z2dpYg%26yaw%3D197.69214!7i16384!8i8192!4m14!1m7!3m6!3m6!1s0x321f4efc7776e583:0x358d9f35d7864a4e!2sAnchi+National+Primary+School!8m2!3d4.4279454!4d114.0073885!16s%2Fg%2F122gqv6b!3m5!1s0x321f4efc7776e583:0x358d9f35d7864a4e!8m2!3d4.4279454!4d114.0073885!16s%2Fg%2F122gqv6b?entry=ttu&g_ep=EgoyMDI2MTExNS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SK Anchi Map 📍')">
-                  📍 View Map
-                </a>
-              </td>
-            </tr>
-
-            <!-- PRIMARY 2 -->
-            <tr>
-              <td>2015 – 2018<br><small style="color: var(--muted);">(Standard 3-6)</small></td>
-              <td class="school-photo-cell">
-                <img src="logo skpp14(1).jpg" alt="Primary School 2" class="school-img" onerror="this.src='https://placehold.co/150x100/d9c4f5/30233e?text=Primary+School+2'">
-                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="var img = document.getElementById('photoSkpp14'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('SK Putrajaya Presint 14(1) Photo 📸');">
-                  📸 View Photo
-                </a>
-                <img id="photoSkpp14" src="skpp14(1).jpeg" alt="SKPP 14(1) Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/e5d5f7/30233e?text=SKPP+14(1)+Photo'">
-              </td>
-              <td>
-                <strong>SK Putrajaya Presint 14(1)</strong><br>
-                <small style="color: var(--muted);">Putrajaya</small>
-              </td>
-              <td>
-                Primary Education (<abbr title="Ujian Pencapaian Sekolah Rendah">UPSR</abbr>)<br>
-                <a href="javascript:void(0)" class="map-btn" onclick="var img = document.getElementById('upsrImgPreview'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('UPSR Result 📄');">
-                  📄 View Result
-                </a>
-                <br>
-                <img id="upsrImgPreview" src="result upsr.jpeg" alt="UPSR Result" style="display: none; max-width: 240px; margin-top: 8px; border-radius: 6px;">
-              </td>
-              <td>
-                <a href="https://www.google.com/maps/place/SK+Putrajaya+Presint+14(1)/@2.953996,101.7242803,17z/data=!3m1!4b1!4m6!3m5!1s0x31cdc9c9eeb55707:0xe259885d10f3de34!8m2!3d2.953996!4d101.7242803!16s%2Fg%2F113qbm6yx?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SK Putrajaya Presint 14(1) Map 📍')">
-                  📍 View Map
-                </a>
-              </td>
-            </tr>
-
-            <!-- SECONDARY 1 -->
-            <tr>
-              <td rowspan="2"><b>Secondary</b></td>
-              <td>2019 – 2021<br><small style="color: var(--muted);">(Form 1-3)</small></td>
-              <td class="school-photo-cell">
-                <img src="logo smkpp14(1).jpeg" alt="Secondary School" class="school-img" onerror="this.src='https://placehold.co/150x100/f2d9ef/30233e?text=Secondary+School'">
-                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="var img = document.getElementById('photoSmkpp14'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('SMK Putrajaya Presint 14(1) Photo 📸');">
-                  📸 View Photo
-                </a>
-                <img id="photoSmkpp14" src="smkpp14(1).jpeg" alt="SMKPP 14(1) Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/f2d9ef/30233e?text=SMKPP+14(1)+Photo'">
-              </td>
-              <td>
-                <strong>SMK Putrajaya Presint 14(1)</strong><br>
-                <small style="color: var(--muted);">Putrajaya</small>
-              </td>
-              <td>Secondary Education</td>
-              <td>
-                <a href="https://www.google.com/maps/place/SMK+Putrajaya+Presint+14+(1)/@2.9524591,101.7225472,17z/data=!3m1!4b1!4m6!3m5!1s0x31cdc9f67458c405:0x9441af2ec41bf69f!8m2!3d2.9524591!4d101.7225472!16s%2Fg%2F1ygbcjwln?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SMK Putrajaya Presint 14(1) 📍')">
-                  📍 View Map
-                </a>
-              </td>
-            </tr>
-
-            <!-- SECONDARY 2 -->
-            <tr>
-              <td>2022 – 2023<br><small style="color: var(--muted);">(Form 4-5)</small></td>
-              <td class="school-photo-cell">
-                <img src="logo smkbp.jpeg" alt="Secondary School 2" class="school-img" onerror="this.src='https://placehold.co/150x100/d9c4f5/30233e?text=Secondary+School+2'">
-                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="var img = document.getElementById('photoSmkbp'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('SMK Bandar Penawar Photo 📸');">
-                  📸 View Photo
-                </a>
-                <img id="photoSmkbp" src="smkbp.jpeg" alt="SMK Bandar Penawar Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/d9c4f5/30233e?text=SMKBP+Photo'">
-              </td>
-              <td>
-                <strong>SMK Bandar Penawar</strong><br>
-                <small style="color: var(--muted);">Bandar Penawar, Johor</small>
-              </td>
-              <td>
-                Secondary Education (<abbr title="Sijil Pelajaran Malaysia">SPM</abbr>)<br>
-                <a href="javascript:void(0)" class="map-btn" onclick="var img = document.getElementById('spmImgPreview'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('SPM Result 📄');">
-                  📄 View Result
-                </a>
-                <br>
-                <img id="spmImgPreview" src="result spm.jpeg" alt="SPM Result" style="display: none; max-width: 240px; margin-top: 8px; border-radius: 6px;">
-              </td>
-              <td>
-                <a href="https://www.google.com/maps/place/SMK+BANDAR+PENAWAR/@1.5872691,104.1459169,13z/data=!4m10!1m2!2m1!1ssmk+bandar+penawar+kota+tinggi!3m6!1s0x31da4d004ca57d2b:0xe850ec7b7e6fb556!8m2!3d1.5628313!4d104.2283755!15sCh5zbWsgYmFuZGFyIHBlbmF3YXIga290YSB0aW5nZ2mSARBzZWNvbmRhcnlfc2Nob29s4AEA!16s%2Fg%2F11vpp8q16n?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('SMK Bandar Penawar Map 📍')">
-                  📍 View Map
-                </a>
-              </td>
-            </tr>
-
-            <!-- TERTIARY -->
-            <tr>
-              <td><b>Tertiary</b></td>
-              <td>2023 – Present</td>
-              <td class="school-photo-cell">
-                <img src="logo uitm.png" alt="University Campus" class="school-img" onerror="this.src='https://placehold.co/150x100/b99add/ffffff?text=UiTM+Campus'">
-                <a href="javascript:void(0)" class="map-btn photo-toggle-btn" onclick="var img = document.getElementById('photoUitm'); img.style.display = (img.style.display === 'none' || img.style.display === '') ? 'block' : 'none'; showToast('UiTM Segamat Photo 📸');">
-                  📸 View Photo
-                </a>
-                <img id="photoUitm" src="uitm class.jpeg" alt="UiTM Segamat Photo" class="school-memory-preview" onerror="this.src='https://placehold.co/300x200/b99add/ffffff?text=UiTM+Segamat+Photo'">
-              </td>
-              <td>
-                <strong>Universiti Teknologi MARA (UiTM)</strong><br>
-                <small style="color: var(--muted);">Cawangan Johor, Kampus Segamat</small>
-              </td>
-              <td>Diploma in Information Management</td>
-              <td>
-                <a href="https://www.google.com/maps/place/UiTM+Cawangan+Johor,+Kampus+Segamat/@2.4879644,102.7267277,17z/data=!3m1!4b1!4m6!3m5!1s0x31ce2c6ce929a871:0xc0dfa5fe6922a589!8m2!3d2.4879644!4d102.7293026!16s%2Fg%2F187cd8bw?entry=ttu&g_ep=EgoyMDI2MTExNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="map-btn" onclick="showToast('UiTM Segamat Map 📍')">
-                  📍 View Map
-                </a>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="back-top-wrap">
-        <a href="#top" class="anchor-btn">↑ Back to Top</a>
-      </div>
-    </section>
-  </div>
-
-  <!-- PAGE 4: EXPERIENCE -->
-  <div id="page-experience" class="page-content">
-    <section class="section-card">
-      <div class="section-heading">
-        <span class="kicker">Career &amp; Practical Journey</span>
-        <h2>Experience</h2>
-        <p>My journey so far</p>
-      </div>
-
-      <div class="experience-item">
-        <div class="exp-sub-header">
-          <h3>1. Internship</h3>
-          <span class="exp-meta">Kejora Development Holding Sdn. Bhd., Johor</span>
-        </div>
-
-        <div class="exp-gallery-strip">
-          <div class="exp-photo-card"><img src="gambar depan company.jpeg" alt="Internship moment 1"></div>
-          <div class="exp-photo-card"><img src="staff intern.jpeg" alt="Internship moment 2"></div>
-          <div class="exp-photo-card"><img src="separate filing ikut kategori booking.jpeg" alt="Internship moment 3"></div>
-          <div class="exp-photo-card"><img src="update file staff.jpeg" alt="Internship moment 4"></div>
-          <div class="exp-photo-card"><img src="filing intern.jpeg" alt="Internship moment 5"></div>
-          <div class="exp-photo-card"><img src="data entry intern.jpeg" alt="Internship moment 6"></div>
-        </div>
-
-        <div class="exp-columns">
-          <div class="exp-box">
-            <h3>What I Do</h3>
-            <ol>
-              <li>Incoming Correspondence &amp; Office Administration.</li>
-              <li>Asset Verification &amp; Inventory Stock Take.</li>
-              <li>Confidential HR Records &amp; File Management.</li>
-              <li>Booking Operations &amp; Excel Data Management.</li>
-              <li>Official Receipt Printing, Verification &amp; Financial Archiving.</li>
-            </ol>
-          </div>
-
-          <div class="exp-box">
-            <h3>What I Get</h3>
-            <ol>
-              <li>Built punctuality, discipline, and time management.</li>
-              <li>Enhanced Microsoft Word and Excel skills in data entry, formulas, file labelling, and accuracy.</li>
-              <li>Strengthened teamwork by cooperating across departments.</li>
-              <li>Improved polite and professional corporate communication skills.</li>
-              <li>Understood corporate workflows, confidential record handling, financial organization, and stock-taking as a foundation for information management roles.</li>
-            </ol>
-          </div>
-        </div>
-      </div>
-
-      <div class="experience-item">
-        <div class="exp-sub-header">
-          <h3>2. Part-Time Job</h3>
-          <span class="exp-meta">Part-time Banquet Hotel The Westin Desaru Coast, Johor</span>
-        </div>
-
-        <div class="exp-gallery-strip">
-          <div class="exp-photo-card"><img src="me banquet pt.jpeg" alt="Banquet moment 1"></div>
-          <div class="exp-photo-card"><img src="banquet pt.jpeg" alt="Banquet moment 2"></div>
-          <div class="exp-photo-card"><img src="banquet pt1.jpeg" alt="Banquet moment 3"></div>
-          <div class="exp-photo-card"><img src="banquet pt2.jpeg" alt="Banquet moment 4"></div>
-          <div class="exp-photo-card"><img src="banquet pt3.jpeg" alt="Banquet moment 5"></div>
-          <div class="exp-photo-card"><img src="banquet pt4.jpeg" alt="Banquet moment 6"></div>
-        </div>
-
-        <div class="exp-columns">
-          <div class="exp-box">
-            <h3>What I Do</h3>
-            <ol>
-              <li>Set up tables, chairs, and event items.</li>
-              <li>Clean cutlery and set up dining tables.</li>
-              <li>Serve food, refill buffets, and pour drinks.</li>
-              <li>Welcome guests and help with their requests.</li>
-              <li>Clear dirty plates and tidy up the room after events.</li>
-            </ol>
-          </div>
-
-          <div class="exp-box">
-            <h3>What I Get</h3>
-            <ol>
-              <li>Improve my communication skills when talking to guests.</li>
-              <li>Manage my time better during busy events.</li>
-              <li>Get to improve social skills.</li>
-              <li>Learn proper 5-star hotel service and etiquette.</li>
-              <li>Become more confident when dealing with different types of people.</li>
-            </ol>
-          </div>
-        </div>
-      </div>
-
-      <br><hr class="section-divider">
-
-      <div class="experience-item">
-        <div class="exp-sub-header">
-          <h3>3. Club and Volunteering</h3>
-          <span class="exp-meta">Seketariat Rakan Muda and Community Service</span>
-        </div>
-        
-        <!-- Galeri Terpisah dalam Baris yang Sama (2 Kiri + 2 Kanan) -->
-        <div class="exp-split-gallery">
-          
-          <!-- Kiri: 2 Gambar Sekretariat Rakan Muda -->
-          <div class="exp-split-group">
-            <h4 class="exp-group-label">Sekretariat Rakan Muda</h4>
-            <div class="exp-split-row">
-              <div class="exp-photo-card">
-                <img src="srm1.jpeg" alt="Sekretariat Rakan Muda 1">
-              </div>
-              <div class="exp-photo-card">
-                <img src="srm2.jpeg" alt="Sekretariat Rakan Muda 2">
-              </div>
-            </div>
-          </div>
-
-          <!-- Pemisah Tengah -->
-          <div class="exp-vertical-divider"></div>
-
-          <!-- Kanan: 2 Gambar Community Service -->
-          <div class="exp-split-group">
-            <h4 class="exp-group-label">Community Service</h4>
-            <div class="exp-split-row">
-              <div class="exp-photo-card">
-                <img src="community service1.jpeg" alt="Community Service 1">
-              </div>
-              <div class="exp-photo-card">
-                <img src="community service2.jpeg" alt="Community Service 2">
-              </div>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- What I Do & What I Get-->
-        <div class="exp-columns">
-          <div class="exp-box">
-            <h3>What I Get From Seketariat Rakan Muda</h3>
-            <ol>
-              <li>Gained experience as the Penolong Ketua Program for the <abbr title="Seketariat Rakan muda">SRM</abbr> Annual General Meeting.</li>
-              <li>Gained experience as a committee member for the <abbr title="Sukan Antara Program">SUPRO</abbr> program with Jawatankuasa Sukan Pelajar (JSP).</li>
-              <li>Served as Exco Rakan Niaga in SRM and gained experience opening booths and dealing with suppliers.</li>
-            </ol>
-          </div>
-
-          <div class="exp-box">
-            <h3>What I Get From Community Service</h3>
-            <ol>
-              <li>Gained my first experience opening a sales booth to raise profit for community service.</li>
-              <li>Joined the "Rimbun Kasih Alam" activity at SK Gemereh, Segamat, which involved making clothes from recycled materials for the students.</li>
-            </ol>
-          </div>
-        </div>
-      </div>
-
-      <div class="back-top-wrap">
-        <a href="#top" class="anchor-btn">↑ Back to Top</a>
-      </div>
-    </section>
-  </div>
-
-  <!-- PAGE 5: FAMILY -->
-  <div id="page-family" class="page-content">
-    <section class="section-card">
-      <div class="section-heading">
-        <div class="kicker">My Favourite People</div>
-        <h2>My Family</h2>
-        <p>Family is where love, support and memories begin.</p>
-      </div>
-
-      <div class="family-main-layout">
-
-        <!-- BAHAGIAN KIRI: FAMILY PHOTO (ATAS - IMAGE MAP) + 3 PARENTS (4:5) + 3 SIBLINGS (4:5) -->
-        <div class="family-photos-column">
-
-          <!-- 1. GAMBAR FAMILY PHOTO -->
-          <figure class="photo-card banner-photo">
-            <img id="familyBannerImg" src="family photo.jpeg" alt="Our Family Photo" usemap="#family-map"
-                 onerror="this.src='https://placehold.co/1000x562/e5d5f7/30233e?text=Family+Photo+(Landscape)'">
-            
-            <map name="family-map" id="familyMap">
-             <!-- GAMBAR KIRI (GAMBAR LAMA) -->
-              <!-- Me -->
-              <area shape="rect" coords="30,50,99,200" href="#parents-section"
-                    onmouseover="showFamilyPopup(event, 'Me (Nur Anisa Dayana Binti Alvani)')"
-                    onmousemove="moveFamilyPopup(event)"
-                    onmouseout="hideFamilyPopup()"
-                    
-
-              <!-- My dad -->
-              <area shape="rect" coords=120,100,225,160" href="#parents-section"
-                    onmouseover="showFamilyPopup(event, 'My dad (Alvani Bin Zainuddin)')"
-                    onmousemove="moveFamilyPopup(event)"
-                    onmouseout="hideFamilyPopup()"
-                    
-
-              <!-- My younger sister -->
-              <area shape="rect" coords="70,150,275,350" href="#siblings-section"
-                    onmouseover="showFamilyPopup(event, 'My younger sister (Anniyah Safirah Binti Alvani)')"
-                    onmousemove="moveFamilyPopup(event)"
-                    onmouseout="hideFamilyPopup()"
-                    
-
-              <!-- My mom -->
-              <area shape="rect" coords="270,40,380,180" href="#parents-section"
-                    onmouseover="showFamilyPopup(event, 'My mom (Saerah Binti Ibrahim)')"
-                    onmousemove="moveFamilyPopup(event)"
-                    onmouseout="hideFamilyPopup()"
-                    
-
-              <!-- My younger brother -->
-              <area shape="rect" coords="285,120,435,540" href="#siblings-section"
-                    onmouseover="showFamilyPopup(event, 'My younger brother (Mohamad Al-Iqqbal Bin Alvani)')"
-                    onmousemove="moveFamilyPopup(event)"
-                    onmouseout="hideFamilyPopup()"
-                    
-
-              <!-- My older brother -->
-              <area shape="rect" coords="380,40,498,485" href="#siblings-section"
-                    onmouseover="showFamilyPopup(event, 'My older brother (Mohamad Al-Danish Bin Alvani)')"
-                    onmousemove="moveFamilyPopup(event)"
-                    onmouseout="hideFamilyPopup()"
-                   
-
-
-              <!-- GAMBAR KANAN -->
-              <!-- Ayah Saya (Kanan) -->
-              <area shape="rect" coords="520,135,708,555" href="#parents-section"
-                    
-                    onmouseover="showFamilyPopup(event, 'My dad 🤍')"
-                    onmousemove="moveFamilyPopup(event)"
-                    onmouseout="hideFamilyPopup()"
-                    
-
-              <!-- Mak Saya (Kanan) -->
-              <area shape="rect" coords="655,155,758,465" href="#parents-section"
-                    
-                    onmouseover="showFamilyPopup(event, 'My mom 🌸')"
-                    onmousemove="moveFamilyPopup(event)"
-                    onmouseout="hideFamilyPopup()"
-                    
-
-              <!-- Saya (Dayana - Kanan) -->
-              <area shape="rect" coords="735,148,808,445" href="#siblings-section"
-                    
-                    onmouseover="showFamilyPopup(event, 'Me ✨')"
-                    onmousemove="moveFamilyPopup(event)"
-                    onmouseout="hideFamilyPopup()"
-                    onclick="showToast('Ini saya, Dayana! ✨')">
-
-              <!-- Abang Saya (Berkaca Mata - Kanan) -->
-              <area shape="rect" coords="785,135,885,515" href="#siblings-section"
-                    
-                    onmouseover="showFamilyPopup(event, 'My younger brother ✦')"
-                    onmousemove="moveFamilyPopup(event)"
-                    onmouseout="hideFamilyPopup()"
-                   
-
-              <!-- Adik Lelaki Saya (Paling Kanan) -->
-              <area shape="rect" coords="872,148,988,538" href="#siblings-section"
-                    
-                    onmouseover="showFamilyPopup(event, 'My brother ✿')"
-                    onmousemove="moveFamilyPopup(event)"
-                    onmouseout="hideFamilyPopup()"
-                    
-            </map>
-
-            <figcaption class="photo-caption">
-              <strong> My Family Photos </strong>
-              A place called home 
-            </figcaption>
-          </figure>
-
-          <!-- 2. BAHAGIAN MY PARENTS (3 GAMBAR 4:5) -->
-          <div>
-            <h3 id="parents-section" class="group-header">♡ My Parents</h3>
-            <div class="three-photo-grid">
-              <figure class="photo-card">
-                <img src="parents1.jpeg" alt="My Parents 1"
-                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Parents+1+(4:5)'">
-                <figcaption class="photo-caption">
-                  <strong>My Dad</strong>
-                  My first hero
-                </figcaption>
-              </figure>
-
-              <figure class="photo-card">
-                <img src="parents2.jpeg" alt="My Parents 2"
-                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Parents+2+(4:5)'">
-                <figcaption class="photo-caption">
-                  <strong>My Parents</strong>
-                  My biggest support system
-                </figcaption>
-              </figure>
-
-              <figure class="photo-card">
-                <img src="parents3.jpeg" alt="My Parents 3"
-                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Parents+3+(4:5)'">
-                <figcaption class="photo-caption">
-                  <strong>My Mom</strong>
-                  My forever best friend
-                </figcaption>
-              </figure>
-            </div>
-          </div>
-
-          <!-- 3. BAHAGIAN MY SIBLINGS (3 GAMBAR 4:5) -->
-          <div>
-            <h3 id="siblings-section" class="group-header">✿ My Siblings</h3>
-            <div class="three-photo-grid">
-              <figure class="photo-card">
-                <img src="sibling1.jpeg" alt="My Siblings 1"
-                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Siblings+1+(4:5)'">
-                <figcaption class="photo-caption">
-                  <strong>My Siblings</strong>
-                  My older brother, me, my younger brother, and lastly my younger sister who returned to Allah at the age of 5 (Al-Fatihah)
-                </figcaption>
-              </figure>
-
-              <figure class="photo-card">
-                <img src="sibling2.jpeg" alt="My Siblings 2"
-                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Siblings+2+(4:5)'">
-                <figcaption class="photo-caption">
-                  <strong>Eid Mubarak Moment</strong>
-                  Still the same bond, just a little older
-                </figcaption>
-              </figure>
-
-              <figure class="photo-card">
-                <img src="sibling3.jpeg" alt="My Siblings 3"
-                     onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Siblings+3+(4:5)'">
-                <figcaption class="photo-caption">
-                  <strong>Siblings Reunite</strong>
-                  Dropping me back off at college
-                </figcaption>
-              </figure>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- BAHAGIAN TEPI (KANAN): SHORT VIDEO MENEGAK (9:16) -->
-        <aside class="family-side-media">
-          <div class="floating-hearts">♡ ✿ ✧</div>
-          <h3>Family Quote</h3>
-          <p> Same roots, endless memories 🌳🤍</p>
-
-          <video autoplay loop muted playsinline controls
-                 poster="https://placehold.co/360x640/e5d5f7/30233e?text=Family+Video+(9:16)">
-            <source src="family quote.mp4" type="video/mp4">
-            Your browser does not support the video tag.
-          </video>
-        </aside>
-
-      </div>
-
-      <div class="back-top-wrap">
-        <a href="#top" class="anchor-btn">↑ Back to Top</a>
-      </div>
-    </section>
-  </div>
-
-  <!-- PAGE 6: GALLERY -->
-  <div id="page-gallery" class="page-content">
-    <section class="section-card">
-      <div class="section-heading">
-        <div class="kicker">Captured Memories</div>
-        <h2>My Gallery</h2>
-        <p>A few favourite snapshots from my life, sorted by category.</p>
-      </div>
-
-      <!-- BUTANG PILIH KATEGORI -->
-      <div class="gallery-filter-bar" role="tablist" aria-label="Gallery categories">
-        <button type="button" class="filter-btn active" onclick="filterCategory('all', this)">All Categories ✦</button>
-        <button type="button" class="filter-btn" onclick="filterCategory('scenery', this)">The View 📸</button>
-        <button type="button" class="filter-btn" onclick="filterCategory('cats', this)">My Cats 🐾</button>
-        <button type="button" class="filter-btn" onclick="filterCategory('friends', this)">My Friends ♡</button>
-        <button type="button" class="filter-btn" onclick="filterCategory('myself', this)">Myself ✨</button>
-      </div>
-
-      <!-- KATEGORI 1: VIEW -->
-      <div class="gallery-category-group first-group" data-group="scenery">
-        <div class="gallery-category-header">
-          <h3>The View 📸</h3>
-          <span class="gallery-category-count">8 Photos</span>
-        </div>
-
-        <div class="gallery-grid">
-          <figure class="gallery-item ratio-4-5">
-            <img src="gallery2.jpeg" alt="Sunset evening walk" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Scenery+1+(4:5)'">
-            <figcaption>Cafe hunting at Melaka with my friends ✦</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="gallery9.jpeg" alt="Beach holiday trip" onerror="this.src='https://placehold.co/400x500/cbb2eb/30233e?text=Scenery+2+(4:5)'">
-            <figcaption>At Resort Tuna Maya, Desaru Beach 🌊</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="gallery10.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Scenery+3+(4:5)'">
-            <figcaption>Bascule bridge in Terengganu</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="gallery11.jpeg" alt="Evening view" onerror="this.src='https://placehold.co/400x500/f2d9ef/30233e?text=Scenery+4+(4:5)'">
-            <figcaption>Going Puteri Beach at Melaka with my friends</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-6-19">
-            <img src="gallery.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Scenery+5+(6:19)'">
-            <figcaption>At Melaka City</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-6-19">
-            <img src="gallery1.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Scenery+6+(6:19)'">
-            <figcaption>Melaka River Cruise</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-6-19">
-            <img src="gallery5.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Scenery+7+(6:19)'">
-            <figcaption>Window view from my room at Zamrud</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-6-19">
-            <img src="gallery3.jpeg" alt="Morning sky view" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Scenery+8+(6:19)'">
-            <figcaption>At Tanjung Balau Beach, Johor</figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <!-- KATEGORI 2: CATS -->
-      <div class="gallery-category-group" data-group="cats">
-        <div class="gallery-category-header">
-          <h3>My Cats 🐾</h3>
-          <span class="gallery-category-count">8 Photos</span>
-        </div>
-
-        <div class="gallery-grid">
-          <figure class="gallery-item ratio-4-5">
-            <img src="cat1.jpeg" alt="Cute cat 1" onerror="this.src='https://placehold.co/400x500/f2d9ef/30233e?text=Cat+1+(4:5)'">
-            <figcaption>Sitting upright on my lap🐾</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="cat2.jpeg" alt="Cute cat 2" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Cat+2+(4:5)'">
-            <figcaption>Waiting patiently for treats ♡</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="cat3.jpeg" alt="Cute cat 3" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Cat+3+(4:5)'">
-            <figcaption>Mid-chill on the bed💤</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="cat4.jpeg" alt="Cute cat 4" onerror="this.src='https://placehold.co/400x500/cbb2eb/30233e?text=Cat+4+(4:5)'">
-            <figcaption>Croissant mode 💤</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="cat5.jpeg" alt="Cute cat 5" onerror="this.src='https://placehold.co/400x500/f2d9ef/30233e?text=Cat+5+(4:5)'">
-            <figcaption>Kitten resting on a woven chair 🐾</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="cat6.jpeg" alt="Cute cat 6" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Cat+6+(4:5)'">
-            <figcaption>Tiny newborn kittens 🥹🤍</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="cat7.jpeg" alt="Cute cat 7" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Cat+7+(4:5)'">
-            <figcaption>Proud mom cat looking up at the camera ✨</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="cat8.jpeg" alt="Cute cat 8" onerror="this.src='https://placehold.co/400x500/cbb2eb/30233e?text=Cat+8+(4:5)'">
-            <figcaption>Full house, full hearts 🐾🤍</figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <!-- KATEGORI 3: FRIENDS -->
-      <div class="gallery-category-group" data-group="friends">
-        <div class="gallery-category-header">
-          <h3>My Friends ♡</h3>
-          <span class="gallery-category-count">8 Photos</span>
-        </div>
-
-        <div class="gallery-grid">
-          <figure class="gallery-item ratio-4-5">
-            <img src="friend3.jpeg" alt="Campus life with friends" onerror="this.src='https://placehold.co/400x500/f2d9ef/30233e?text=Friends+1+(4:5)'">
-            <figcaption>My Forever old Friends ♡</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="friend.jpeg" alt="Cafe hopping with friends" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Friends+2+(4:5)'">
-            <figcaption>My highschool friends ✨</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="friend1.jpeg" alt="Weekend hangout" onerror="this.src='https://placehold.co/400x500/b99add/ffffff?text=Friends+3+(4:5)'">
-            <figcaption>My group assignment since Semester 1 ✿</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="friend2.jpeg" alt="Memories with friends" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Friends+4+(4:5)'">
-            <figcaption>My girls classmates ✨</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-6-19">
-            <img src="friend4.jpeg" alt="Friends moment 5" onerror="this.src='https://placehold.co/180x570/f2d9ef/30233e?text=Friends+5+(6:19)'">
-            <figcaption>My close friends at University ♡</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-6-19">
-            <img src="friend5.jpeg" alt="Friends moment 6" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Friends+6+(6:19)'">
-            <figcaption>Chaos comes in threes 😂🤍</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-6-19">
-            <img src="friend6.jpeg" alt="Friends moment 7" onerror="this.src='https://placehold.co/180x570/b99add/ffffff?text=Friends+7+(6:19)'">
-            <figcaption>My intern Friends ✦</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-6-19">
-            <img src="friend7.jpeg" alt="Friends moment 8" onerror="this.src='https://placehold.co/180x570/d9c4f5/30233e?text=Friends+8+(6:19)'">
-            <figcaption>Trip to Malacca with them 💗</figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <!-- KATEGORI 4: MYSELF -->
-      <div class="gallery-category-group" data-group="myself">
-        <div class="gallery-category-header">
-          <h3>✨ Myself</h3>
-          <span class="gallery-category-count">8 Photos</span>
-        </div>
-
-        <div class="gallery-grid">
-          <figure class="gallery-item ratio-4-5">
-            <img src="myself4.jpeg" alt="Personal portrait 1" onerror="this.src='https://placehold.co/400x500/b99add/ffffff?text=Myself+1+(4:5)'">
-            <figcaption>Love this makeup on me ✨</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="myself5.jpeg" alt="Personal portrait 2" onerror="this.src='https://placehold.co/400x500/f5e1f4/30233e?text=Myself+2+(4:5)'">
-            <figcaption>My favourite person take this picture 🌸</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="myself6.jpeg" alt="Personal portrait 3" onerror="this.src='https://placehold.co/400x500/d9c4f5/30233e?text=Myself+3+(4:5)'">
-            <figcaption>Love take photoboth with my favurite person 💗</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-4-5">
-            <img src="myself7.jpeg" alt="Personal portrait 4" onerror="this.src='https://placehold.co/400x500/e5d5f7/30233e?text=Myself+4+(4:5)'">
-            <figcaption>Masquerade Theme ✦</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-6-19">
-            <img src="myself.jpeg" alt="Personal portrait 5" onerror="this.src='https://placehold.co/180x570/b99add/ffffff?text=Myself+5+(6:19)'">
-            <figcaption>Cafe hunting at Malacca ♡</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-6-19">
-            <img src="myself1.jpeg" alt="Personal portrait 6" onerror="this.src='https://placehold.co/180x570/f5e1f4/30233e?text=Myself+6+(6:19)'">
-            <figcaption>Love take picture of my outfit ♡</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-6-19">
-            <img src="myself2.jpeg" alt="Personal portrait 7" onerror="this.src='https://placehold.co/180x570/d9c4f5/30233e?text=Myself+7+(6:19)'">
-            <figcaption>Me in Kebaya ✿</figcaption>
-          </figure>
-
-          <figure class="gallery-item ratio-6-19">
-            <img src="myself3.jpeg" alt="Personal portrait 8" onerror="this.src='https://placehold.co/180x570/e5d5f7/30233e?text=Myself+8+(6:19)'">
-            <figcaption>Love selfies ⟡ </figcaption>
-          </figure>
-        </div>
-      </div>
-
-      <div class="back-top-wrap">
-        <a href="#top" class="anchor-btn">↑ Back to Top</a>
-      </div>
-    </section>
-  </div>
-
-  <!-- WIDGET JAM & TARIKH -->
-  <div class="cute-clock-widget" aria-live="off">
-    <div class="date-box">
-      <span>🗓️</span> <span id="currentDate">-- --- ----</span>
-    </div>
-    <div class="divider">•</div>
-    <div class="time-box">
-      <span>⏰</span> <span id="currentTime">--:--:--</span>
-    </div>
-  </div>
-
-</main>
-
-<!-- ELEMEN POPUP UNTUK HOVER IMAGE MAP -->
-<div id="familyHoverPopup" class="family-hover-popup"></div>
-
-<div id="toastNotification" class="toast-notification" role="status">
-  Welcome to Dayana's Website! ✨
-</div>
-
-<footer>
-  <div class="footer-socials" aria-label="Social media links">
-    <a class="footer-social-link" href="https://wa.me/601120756350" target="_blank" rel="noopener noreferrer" title="WhatsApp Me" aria-label="WhatsApp" onclick="showToast('Opening WhatsApp in new tab! 💬')">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.458 3.474 1.328 4.988L2 22l5.188-1.359a9.93 9.93 0 0 0 4.843 1.258h.004c5.515 0 9.969-4.454 9.969-9.969A9.934 9.934 0 0 0 19.08 4.92 9.903 9.903 0 0 0 12.031 2zm5.816 14.265c-.246.695-1.43 1.328-1.984 1.41-.508.074-1.148.105-1.852-.117-.429-.137-.976-.32-1.679-.625-2.953-1.274-4.883-4.246-5.031-4.442-.145-.195-1.203-1.598-1.203-3.047 0-1.45.758-2.164 1.027-2.457.27-.293.59-.367.785-.367.196 0 .391.004.563.012.18.008.422-.07.66.504.246.59.836 2.039.91 2.187.074.149.121.321.023.516-.097.195-.148.32-.293.492-.148.172-.312.383-.445.516-.148.148-.305.308-.133.605.172.293.766 1.262 1.645 2.043 1.132 1.008 2.086 1.32 2.383 1.469.293.148.464.125.636-.074.172-.196.738-.859.934-1.153.195-.293.391-.246.66-.148.27.098 1.719.812 2.012.961.293.148.488.222.562.344.074.125.074.715-.172 1.41z"/>
-      </svg>
-    </a>
-
-    <a class="footer-social-link" href="https://www.tiktok.com/@nrddayyana" target="_blank" rel="noopener noreferrer" title="Follow on TikTok" aria-label="TikTok" onclick="showToast('Opening TikTok in new tab! 🎵')">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
-      </svg>
-    </a>
-
-    <a class="footer-social-link" href="https://www.instagram.com/nrddayyana/" target="_blank" rel="noopener noreferrer" title="Follow on Instagram" aria-label="Instagram" onclick="showToast('Opening Instagram in new tab! ✨')">
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25zM12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
-      </svg>
-    </a>
-  </div>
-
-  <p>Made with ♡ by <b>Dayana</b></p>
-  <p>IMD318 • Personal Website</p>
-  <p>© <span id="year"></span> All rights reserved.</p>
-</footer>
-
-<script>
+```javascript
 let toastTimer;
+
 function showToast(message) {
   const toast = document.getElementById("toastNotification");
   if (!toast) return;
@@ -2249,6 +2248,15 @@ function showToast(message) {
   toastTimer = setTimeout(() => {
     toast.classList.remove("show");
   }, 3000);
+}
+
+function toggleElementById(elementId, toastText) {
+  const el = document.getElementById(elementId);
+  if (!el) return;
+  el.style.display = (el.style.display === "none" || el.style.display === "") ? "block" : "none";
+  if (toastText) {
+    showToast(toastText);
+  }
 }
 
 // Fungsi Pop-up Hover untuk Image Map Keluarga
@@ -2329,8 +2337,10 @@ function navigateTo(pageId, pageName) {
 
   const navList = document.getElementById("navLinks");
   const menuToggle = document.getElementById("menuToggle");
-  navList.classList.remove("open");
-  menuToggle.setAttribute("aria-expanded", "false");
+  if (navList && menuToggle) {
+    navList.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+  }
 
   if (pageId === 'family') {
     setTimeout(resizeFamilyImageMap, 50);
@@ -2362,16 +2372,22 @@ function filterCategory(category, clickedBtn) {
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
-menuToggle.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-});
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+}
 
 function updateClockAndDate() {
+  const dateEl = document.getElementById("currentDate");
+  const timeEl = document.getElementById("currentTime");
+  if (!dateEl || !timeEl) return;
+
   const now = new Date();
   const options = { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' };
-  document.getElementById("currentDate").textContent = now.toLocaleDateString('en-GB', options);
-  document.getElementById("currentTime").textContent = now.toLocaleTimeString();
+  dateEl.textContent = now.toLocaleDateString('en-GB', options);
+  timeEl.textContent = now.toLocaleTimeString();
 }
 updateClockAndDate();
 setInterval(updateClockAndDate, 1000);
@@ -2389,8 +2405,10 @@ window.addEventListener("load", () => {
 
 window.addEventListener("resize", resizeFamilyImageMap);
 
-document.getElementById("year").textContent = new Date().getFullYear();
-</script>
+const yearEl = document.getElementById("year");
+if (yearEl) {
+  yearEl.textContent = new Date().getFullYear();
+}
+```[cite: 2]
 
-</body>
-</html>
+<FollowUp label="Nak semak atau ubah apa-apa lagi pada laman web ini?" query="Ada tak bahagian lain dalam index.html, style.css, atau script.js yang boleh ditambah baik?"/>
