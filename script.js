@@ -1,5 +1,5 @@
+<script>
 let toastTimer;
-
 function showToast(message) {
   const toast = document.getElementById("toastNotification");
   if (!toast) return;
@@ -9,15 +9,6 @@ function showToast(message) {
   toastTimer = setTimeout(() => {
     toast.classList.remove("show");
   }, 3000);
-}
-
-function toggleElementById(elementId, toastText) {
-  const el = document.getElementById(elementId);
-  if (!el) return;
-  el.style.display = (el.style.display === "none" || el.style.display === "") ? "block" : "none";
-  if (toastText) {
-    showToast(toastText);
-  }
 }
 
 // Fungsi Pop-up Hover untuk Image Map Keluarga
@@ -98,10 +89,8 @@ function navigateTo(pageId, pageName) {
 
   const navList = document.getElementById("navLinks");
   const menuToggle = document.getElementById("menuToggle");
-  if (navList && menuToggle) {
-    navList.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-  }
+  navList.classList.remove("open");
+  menuToggle.setAttribute("aria-expanded", "false");
 
   if (pageId === 'family') {
     setTimeout(resizeFamilyImageMap, 50);
@@ -133,22 +122,16 @@ function filterCategory(category, clickedBtn) {
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
-if (menuToggle && navLinks) {
-  menuToggle.addEventListener("click", () => {
-    const isOpen = navLinks.classList.toggle("open");
-    menuToggle.setAttribute("aria-expanded", String(isOpen));
-  });
-}
+menuToggle.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+});
 
 function updateClockAndDate() {
-  const dateEl = document.getElementById("currentDate");
-  const timeEl = document.getElementById("currentTime");
-  if (!dateEl || !timeEl) return;
-
   const now = new Date();
   const options = { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' };
-  dateEl.textContent = now.toLocaleDateString('en-GB', options);
-  timeEl.textContent = now.toLocaleTimeString();
+  document.getElementById("currentDate").textContent = now.toLocaleDateString('en-GB', options);
+  document.getElementById("currentTime").textContent = now.toLocaleTimeString();
 }
 updateClockAndDate();
 setInterval(updateClockAndDate, 1000);
@@ -166,7 +149,5 @@ window.addEventListener("load", () => {
 
 window.addEventListener("resize", resizeFamilyImageMap);
 
-const yearEl = document.getElementById("year");
-if (yearEl) {
-  yearEl.textContent = new Date().getFullYear();
-}
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
